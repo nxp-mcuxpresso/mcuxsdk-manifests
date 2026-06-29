@@ -46,6 +46,19 @@ manifest:
     groups:
     - vglite
     - middleware
+  - name: flexgpu
+    repo-path: flexgpu
+    userdata:
+      owner: camelia.groza@nxp.com
+      track_branch: release/26.12.00-pvw2
+      branch_flow: false
+      display_name: flexgpu
+      description: FlexGPU driver library
+    path: mcuxsdk/middleware/flexgpu
+    revision: dfd3fa5e40145fc2558799809e69ddaa0bdf936b
+    groups:
+    - flexgpu
+    - middleware
   - name: lvgl
     userdata:
       owner: cosmin.radu_1@nxp.com
