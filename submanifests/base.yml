@@ -17,7 +17,7 @@ manifest:
     groups:
     - bifrost
     userdata:
-      track_branch: release/26.06.00
+      track_branch: release/26.06.00-lts
       branch_flow: false
   - name: core
     path: mcuxsdk/
