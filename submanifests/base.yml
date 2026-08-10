@@ -90,7 +90,7 @@ manifest:
     groups:
     - doc
     userdata:
-      track_branch: main
+      track_branch: release/26.06.00-lts
       branch_flow: false
       display_name: Documentation
       description: Documentation for NXP MCUXpresso SDK, providing comprehensive reference
