@@ -113,7 +113,7 @@ manifest:
   - name: tfm
     userdata:
       owner: waqar.tahir@nxp.com
-      track_branch: mcux_main
+      track_branch: release/26.06.00-lts
       branch_flow: false
       display_name: TFM
       description: Trusted Firmware - M Library
