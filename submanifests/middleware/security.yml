@@ -120,7 +120,7 @@ manifest:
     path: mcuxsdk/middleware/tfm/tf-m
     remote: nxp
     repo-path: nxp_tf-m
-    revision: 26472ad9e3e1f385a4e09b2419e4210a884cdfb5
+    revision: dc6d72bd54e4f662e593c22d076a39b54d47e6ce
     groups:
     - tfm
   - name: psa_crypto_driver
