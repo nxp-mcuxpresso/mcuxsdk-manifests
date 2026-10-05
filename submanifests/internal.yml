@@ -136,7 +136,7 @@ manifest:
       branch_flow: false
   - name: mcu-sdk-examples-int
     path: mcuxsdk/examples_int
-    revision: 4435e530a85c3ea5396787b995dfae2781b4b737
+    revision: aa82437e8f56c5b56df01de98a8995e4885b46f7
     groups:
     - bifrost
     userdata:
@@ -198,7 +198,7 @@ manifest:
       track_branch: main
       branch_flow: false
     path: mcuxsdk/components/crypto_benchmark
-    revision: 18df490c8050cbdf289034e9cd6c342d1e91c05f
+    revision: 476427922a935cf9f2ba387e694f72bf63b7e9b0
     groups:
     - bifrost
   - name: bluetooth_private
