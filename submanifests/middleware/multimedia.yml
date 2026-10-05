@@ -154,7 +154,7 @@ manifest:
       display_name: openvg
       description: openvg lib
     path: mcuxsdk/middleware/openvg
-    revision: 22c5063880fa37b7f7de1e0831c8282395808aad
+    revision: 7dd80ea4ee9a817d806a6a54867be790a38b83cb
     url: https://github.com/nxp-mcuxpresso/mcux-openvg
     groups:
     - openvg
