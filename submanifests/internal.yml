@@ -97,7 +97,7 @@ manifest:
       description: Health Care IoT Reference Design using ThreadX RTOS
   - name: threadx
     path: mcuxsdk/rtos/eclipse-threadx/threadx
-    revision: 631fb3688b9d0fcd14650c49ae274e47d9bceb7f
+    revision: 7b9ba1e4ebebbb110fd4654da0fdc4923e47355e
     groups:
     - bifrost
     userdata:
