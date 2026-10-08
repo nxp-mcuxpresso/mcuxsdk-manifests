@@ -17,7 +17,7 @@ manifest:
       display_name: Wireless Connectivity Framework
       description: Abstraction and Integration Layer for the connectivity Stacks,
         MAC and Link Layers
-    revision: ef762bea4017fdabed5a0d2418673d1d4660a9b9
+    revision: 0d4dde315ef78dfac13d9f34995198bf580a6ada
     path: mcuxsdk/middleware/wireless/framework
     groups:
     - connectivity-framework
@@ -47,7 +47,7 @@ manifest:
       display_name: Wireless BLE Controller
       description: wireless ble_controller middleware
     path: mcuxsdk/middleware/wireless/ble_controller
-    revision: c4afc0c543716a056b38e38f9d290c24af76d37e
+    revision: f7c25b7ad81caf31e9d954b70210b97eaf19a6a8
     groups:
     - ble_controller
     - middleware
