@@ -11,21 +11,21 @@ manifest:
   projects:
   - name: freertos-kernel
     path: mcuxsdk/rtos/freertos/freertos-kernel
-    revision: 47394c9248c9f608da8147d04034e89414fd3429
+    revision: 6ef09580731045a89b867e8ae53a435f5aed5c17
     groups:
     - freertos
     - rtos
     - ble_nxp
     userdata:
       owner: michal.princ@nxp.com
-      track_branch: release/26.06.00
+      track_branch: release/26.06.00-lts
       branch_flow: true
       display_name: MCUX FreeRTOS
       description: MCUX FreeRTOS
   - name: freertos-kernel-upstream
     url: https://github.com/FreeRTOS/FreeRTOS-Kernel.git
     path: mcuxsdk/rtos/freertos/freertos-kernel-upstream
-    revision: 0adc196d4bd52a2d91102b525b0aafc1e14a2386
+    revision: 3a22924e0a9ddbbc8b0758881c33b3422a5cc20d
     groups:
     - freertos
     - rtos

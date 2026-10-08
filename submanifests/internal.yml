@@ -23,12 +23,12 @@ manifest:
       branch_flow: false
   - name: mcu-sdk-ecosystem
     path: mcuxsdk/ecosystem
-    revision: f5c9646eac6fdd1664e776a0c604f3bf6a9d2620
+    revision: 8685698060e1462f31c680f87511582438be7a93
     west-commands: scripts/west_commands.yml
     groups:
     - bifrost
     userdata:
-      track_branch: release/26.06.00
+      track_branch: release/26.06.00-lts
       branch_flow: true
   - name: sdk_components
     path: mcuxsdk/ecosystem/sdk_generator/modules/sdk_components
