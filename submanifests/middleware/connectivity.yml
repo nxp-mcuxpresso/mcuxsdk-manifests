@@ -18,14 +18,14 @@ manifest:
       branch_flow: false
       display_name: USB stack
       description: Host, Device, OTG
-    revision: 2289f6c8ce0d07e57421ed9b50e2a82d0c38568b
+    revision: 8c3c989a71ddf24b649edbc968d7ecd7fefeb31e
     path: mcuxsdk/middleware/usb
     repo-path: mcux-sdk-middleware-usb
     groups:
     - usb
     - middleware
   - name: lwip
-    revision: cdaccbee1a9e30409111dab65407de87c0379cc6
+    revision: a70f170c997976b802df03cc73205fedd7782836
     path: mcuxsdk/middleware/lwip
     groups:
     - lwip
