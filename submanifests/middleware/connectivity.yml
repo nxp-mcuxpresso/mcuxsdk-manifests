@@ -31,7 +31,7 @@ manifest:
     - lwip
     - middleware
     userdata:
-      track_branch: mcux_main
+      track_branch: release/26.06.00-lts
       branch_flow: false
       display_name: lwIP
       description: TCP/IP Networking Stack
