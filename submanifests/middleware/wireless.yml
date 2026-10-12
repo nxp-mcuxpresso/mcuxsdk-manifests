@@ -90,7 +90,7 @@ manifest:
       branch_flow: false
       has_examples: true
     path: mcuxsdk/middleware/edgefast_open
-    revision: bf0a98c8b6ec1eb7a6b8f995d8773783aafe3d6d
+    revision: da9115eeabea6d6ccfbc2bbeee2f8798c5b49c1f
     repo-path: edgefast-open
     groups:
     - edgefast_open
