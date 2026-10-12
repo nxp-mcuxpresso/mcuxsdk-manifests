@@ -61,7 +61,7 @@ manifest:
       display_name: Wireless BLE stack
       description: BLE
     path: mcuxsdk/middleware/wireless/bluetooth
-    revision: b53b4e096a5563fe74194cdaf813d6d9914b0fb0
+    revision: 06f9b295869f1217dae0c4ee9cfeefe26a55b5f7
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-bluetooth-host
     groups:
     - bluetooth
@@ -76,7 +76,7 @@ manifest:
       display_name: Wireless XCVR Driver
       description: Transceiver Driver for 2.4GHz narrowband radios
     path: mcuxsdk/middleware/wireless/XCVR
-    revision: 41d07259d3f9a78c81af48b4d34c5b82e71c1055
+    revision: c7b21c60a2674d56dd646078aeb3456622195d9c
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-xcvr
     groups:
     - XCVR
@@ -116,7 +116,7 @@ manifest:
       display_name: Bluetooth and Bluetooth Low Energy Host Stack
       description: Bluetooth and Bluetooth Low Energy Host Stack.
     path: mcuxsdk/middleware/wireless/ethermind
-    revision: dcf3f5467a56312ef01240b1342ba18a854c396f
+    revision: 5371964dabf0c5fbb39d5b00b828c68603bd4e97
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-ethermind
     groups:
     - ethermind
@@ -129,7 +129,7 @@ manifest:
       display_name: NXP Wi-Fi
       description: NXP Wi-Fi
     path: mcuxsdk/middleware/wifi_nxp
-    revision: bf4e2e00eb23f92e26b87cb54ffb26368be0b142
+    revision: 6c40b999fe6a8f6c0985052a1ed5b0e765f77214
     url: https://github.com/NXP/wifi_nxp
     groups:
     - wifi_nxp
@@ -141,7 +141,7 @@ manifest:
       display_name: RW61X Firmware Binary
       description: WIFI, BLE and 15.4 Firmware Binaries.
     path: mcuxsdk/components/conn_fwloader/fw_bin
-    revision: 2b003d3149561e0675bd311cd9bc86fbd840489f
+    revision: 0984c6b8ed11af74b4e1b2bdbf91f61c7afe5775
     url: https://github.com/NXP/wifi_nb_fw
     groups:
     - fw_bin
@@ -167,7 +167,7 @@ manifest:
       display_name: wpa_supplicant-rtos
       description: wpa_supplicant-rtos
     path: mcuxsdk/middleware/wireless/wpa_supplicant-rtos
-    revision: 1b4aa64b40f4c9887c8e60f9712d0ca49f622a29
+    revision: 2f2547c8e984873edc27136fc1535bac385be49c
     groups:
     - wpa_supplicant-rtos
     - wifi_nxp
@@ -179,6 +179,6 @@ manifest:
       display_name: coex
       description: coex examples for NXP RW612 SoC
     path: mcuxsdk/middleware/wireless/coex
-    revision: 1e985571571bc7a72f4bbb5ab8d15bd6eb7175eb
+    revision: 3ab94229c8725c940be404dfbafbd09a95d69d36
     groups:
     - coex
