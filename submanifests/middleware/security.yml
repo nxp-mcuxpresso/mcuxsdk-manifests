@@ -72,12 +72,12 @@ manifest:
     - path: framework
     userdata:
       owner: vit.solcik@nxp.com
-      track_branch: mbedtls_v4.1.0
+      track_branch: mbedtls_v4.2.0
       branch_flow: false
       display_name: mbedtls
       description: mbedtls SSL/TLS library
     path: mcuxsdk/middleware/mbedtls
-    revision: faa2d04e2e933a344e304f9bf282c888a94f6f07
+    revision: d61031a9162b4f8879358ca842cc455a809493f5
     groups:
     - mbedtls
     - security
@@ -126,13 +126,13 @@ manifest:
   - name: psa_crypto_driver
     userdata:
       owner: vit.chmelar@nxp.com
-      track_branch: release/26.06.00
+      track_branch: release/26.06.00-lts
       branch_flow: true
       display_name: PSA CRYPTO DRIVER
       description: PSA crypto driver interface to use cryptographic library running
         on NXP crypto Hardware IP
     path: mcuxsdk/components/psa_crypto_driver
-    revision: a211eea83903fb05c8cca51aabe38cf62e6c0d1f
+    revision: ef584203988c4df28396df13fc0d0150fe973214
     url: https://github.com/NXP/psa_crypto_driver
     groups:
     - psa_crypto_driver
@@ -237,10 +237,10 @@ manifest:
     submodules: true
     userdata:
       owner: vit.solcik@nxp.com
-      track_branch: mcux_tf_psa_crypto_v1.1.0
+      track_branch: mcux_tf_psa_crypto_v1.2.0
       branch_flow: false
     path: mcuxsdk/middleware/mbedtls/tf-psa-crypto
-    revision: fe8b79bedc9e17a2c9ed61976d63257bab57b9da
+    revision: a6c6dbb0593cf15187b3093ca8c0226e5e95d467
     remote: nxp-mcuxpresso
     groups:
     - psa_crypto_driver
