@@ -41,7 +41,7 @@ manifest:
       display_name: MCMGR
       description: Multicore manager
   - name: rpmsg-lite
-    revision: 5375c99745cc3dde7c99f30339fbf1973d61e413
+    revision: 2b37d5c665bab66187cf3a6f423f25875a06969d
     path: mcuxsdk/middleware/multicore/rpmsg-lite
     url: https://github.com/nxp-mcuxpresso/rpmsg-lite
     groups:
