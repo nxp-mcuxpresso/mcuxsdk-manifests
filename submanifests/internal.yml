@@ -160,7 +160,7 @@ manifest:
       display_name: emWin
       description: emWin graphics library
     path: mcuxsdk/middleware/emwin
-    revision: afe1414d1b1f75efb77453a454eeec014b70dc8a
+    revision: 622b8cf562ef8a279a225da99412d682298daeec
     groups:
     - bifrost
   - name: ieee-802.15.4_private
