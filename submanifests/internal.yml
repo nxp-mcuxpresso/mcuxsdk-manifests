@@ -82,7 +82,7 @@ manifest:
       branch_flow: false
   - name: hciot-threadx
     path: mcuxsdk/examples/wireless_examples/reference_design/health_care_iot_threadx
-    revision: 70eb994eef13732e39a0302503e66d1bdf2865b9
+    revision: 6be410c3384328b2cd444586f3473c976a5926b0
     groups:
     - bifrost
     userdata:
@@ -92,7 +92,7 @@ manifest:
       description: Health Care IoT Reference Design using ThreadX RTOS
   - name: threadx
     path: mcuxsdk/rtos/eclipse-threadx/threadx
-    revision: be411ceed27a88831791c2023617c15d6069a649
+    revision: 7b9ba1e4ebebbb110fd4654da0fdc4923e47355e
     groups:
     - bifrost
     userdata:
@@ -110,7 +110,7 @@ manifest:
       branch_flow: false
   - name: fw_v19_nb
     path: mcuxsdk/middleware/wireless/fw_v19_nb
-    revision: 86a9c377e11ffa702d5d30be7065b45a7e321188
+    revision: d9fb9b2648c702f033990f4880e65f01749a4536
     groups:
     - bifrost
     - fw_v19_nb
@@ -159,7 +159,7 @@ manifest:
       track_branch: main
       branch_flow: false
     path: mcuxsdk/middleware/wireless/ieee-802.15.4_private
-    revision: 0092b875da67f672ce4df2f5c3e6561c7399c618
+    revision: 64559ba6b1ca29b2f4dcdb6a1186e081cc8f49a2
     repo-path: mcux-sdk-middleware-ieee_802.15.4-int
     groups:
     - bifrost
@@ -197,7 +197,7 @@ manifest:
       track_branch: develop/main
       branch_flow: false
     path: mcuxsdk/middleware/wireless/bluetooth_private
-    revision: 4880fed99c88ae9f9e7a87aaf1ca2e60438621a0
+    revision: 4a2bd4aad5571ce5be35fcbbf0b8dc06e1e225cc
     repo-path: mcux-sdk-middleware-bluetooth-int
     groups:
     - bifrost

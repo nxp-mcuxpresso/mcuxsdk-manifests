@@ -17,7 +17,7 @@ manifest:
       display_name: Wireless Connectivity Framework
       description: Abstraction and Integration Layer for the connectivity Stacks,
         MAC and Link Layers
-    revision: 8fb84c410e5d146d60ede577f94bdbc3bce51dba
+    revision: eb3154749a3d19a5ca9986d46b867d559832fc1c
     path: mcuxsdk/middleware/wireless/framework
     groups:
     - connectivity-framework
@@ -33,7 +33,7 @@ manifest:
       display_name: Wireless GENFSK
       description: GENFSK
     path: mcuxsdk/middleware/wireless/genfsk
-    revision: 87e056c10608c052b5efc6a8c4a51e4de1e9e9ee
+    revision: 58030a00066956a1e1ccaf69a39298300269837b
     groups:
     - genfsk
     - middleware
@@ -47,7 +47,7 @@ manifest:
       display_name: Wireless BLE Controller
       description: wireless ble_controller middleware
     path: mcuxsdk/middleware/wireless/ble_controller
-    revision: 6332e6e12dd66314cd6ba53d33247309557cda64
+    revision: 4a83a853864f5cab5297c2ce8adb2d7c0167723a
     groups:
     - ble_controller
     - middleware
@@ -61,7 +61,7 @@ manifest:
       display_name: Wireless BLE stack
       description: BLE
     path: mcuxsdk/middleware/wireless/bluetooth
-    revision: 99e909300478f83c7afb59f6b3fe9d645ad8aba5
+    revision: 3ba3e8cd6790fe4bcf41ac83a3325c4cf285f5a8
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-bluetooth-host
     groups:
     - bluetooth
@@ -76,7 +76,7 @@ manifest:
       display_name: Wireless XCVR Driver
       description: Transceiver Driver for 2.4GHz narrowband radios
     path: mcuxsdk/middleware/wireless/XCVR
-    revision: adbb04727c18c1996e6ac12ad36834b00d9d6afb
+    revision: 6842163d036f702157b56c390780eb162f91fe53
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-xcvr
     groups:
     - XCVR
@@ -113,7 +113,7 @@ manifest:
       display_name: IEEE 802.15.4 MACPHY Software
       description: Software implementation for the IEEE 802.15.4 MACPHY
     path: mcuxsdk/middleware/wireless/ieee-802.15.4
-    revision: 026785e9391a1d7d3d8523711278cf3f72b6cc59
+    revision: b812170221d439d9c10e1b32cbc815071225272c
     repo-path: mcux-sdk-middleware-ieee_802.15.4
     groups:
     - ieee-802.15.4
@@ -177,7 +177,7 @@ manifest:
       display_name: wpa_supplicant-rtos
       description: wpa_supplicant-rtos
     path: mcuxsdk/middleware/wireless/wpa_supplicant-rtos
-    revision: 7cd5c1c212565ff05e7f3037cffba2724a134d5e
+    revision: 64d5638038139b64a29c6c1a241bff889acd5a42
     groups:
     - wpa_supplicant-rtos
     - wifi_nxp
