@@ -22,7 +22,7 @@ manifest:
   - name: core
     path: mcuxsdk/
     repo-path: mcuxsdk-core
-    revision: ffca518e383de7f1a6cb26d003e07b480993c6b9
+    revision: 9eae334738d587dee9de3a51af72dd6a1928afb0
     west-commands: scripts/west_commands.yml
     groups:
     - core
