@@ -12,7 +12,7 @@ manifest:
   - name: bifrost
     path: bifrost
     remote: nxp-zephyr
-    revision: 44423981eb920f9326c8f1c56bb1c1cf66cf6871
+    revision: 29f1999d3f698907ed7a8d2c3a5ed963a7c425d8
     west-commands: scripts/west_commands.yml
     groups:
     - bifrost
@@ -74,7 +74,7 @@ manifest:
         integration.
   - name: mcu-sdk-components
     repo-path: mcux-component
-    revision: 76312072467899c1e778ffe5dcfcc05005da0e1c
+    revision: 688c1b234a39af106f9225da60bb8cd89c6224fb
     path: mcuxsdk/components
     groups:
     - components
