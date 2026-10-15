@@ -117,7 +117,7 @@ manifest:
       branch_flow: false
   - name: fw_v19_nb
     path: mcuxsdk/middleware/wireless/fw_v19_nb
-    revision: d4195a7a289f6036e435a10e539f156fdec383ec
+    revision: 4a81eebbf71b0643e6a401a1d21c57e4323ffe17
     groups:
     - bifrost
     - fw_v19_nb
@@ -169,7 +169,7 @@ manifest:
       track_branch: main
       branch_flow: false
     path: mcuxsdk/middleware/wireless/ieee-802.15.4_private
-    revision: 9587b0fb791ce0ebb606e9dddde39be4684cb51d
+    revision: 9175fc0862ad00d9450cee591a254f66238d7d3e
     repo-path: mcux-sdk-middleware-ieee_802.15.4-int
     groups:
     - bifrost
@@ -207,7 +207,7 @@ manifest:
       track_branch: develop/main
       branch_flow: false
     path: mcuxsdk/middleware/wireless/bluetooth_private
-    revision: c3ffd90c39a505ab16de4a2abdee638388a3b093
+    revision: 4cc357b5ae44709db0ddf7bbabaf0a1448151942
     repo-path: mcux-sdk-middleware-bluetooth-int
     groups:
     - bifrost
