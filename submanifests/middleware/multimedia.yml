@@ -42,7 +42,7 @@ manifest:
       display_name: vglite sdk
       description: Integration layer for the vglite graphics library
     path: mcuxsdk/middleware/vglite/vglite_sdk
-    revision: 6e74b18ab526f8470b74d50c22bf7f358a48a9fa
+    revision: 5a2f276682751f87e7519b258a2f7a3a24abfd37
     groups:
     - vglite
     - middleware
