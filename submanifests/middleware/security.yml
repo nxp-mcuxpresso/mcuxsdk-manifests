@@ -237,7 +237,7 @@ manifest:
     submodules: true
     userdata:
       owner: vit.solcik@nxp.com
-      track_branch: mcux_tf_psa_crypto_v1.2.0
+      track_branch: release/26.06-lts
       branch_flow: false
     path: mcuxsdk/middleware/mbedtls/tf-psa-crypto
     revision: 385296f94d9c2a51dcd0fb0def8803582af9e01f
