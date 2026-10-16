@@ -82,7 +82,7 @@ manifest:
       branch_flow: false
   - name: hciot-threadx
     path: mcuxsdk/examples/wireless_examples/reference_design/health_care_iot_threadx
-    revision: a16ced08b2efbfd149710032edddbe83aa8fbc50
+    revision: 6be410c3384328b2cd444586f3473c976a5926b0
     groups:
     - bifrost
     userdata:
