@@ -62,12 +62,12 @@ manifest:
   - name: lvgl
     userdata:
       owner: cosmin.radu_1@nxp.com
-      track_branch: release/nxp-v9.4.0
+      track_branch: release/nxp-v9.6.0
       branch_flow: false
       display_name: lvgl
       description: lvgl graphics library
     path: mcuxsdk/middleware/lvgl
-    revision: 0779788b76285538b25c7c6d80b1b6856dfeb2bf
+    revision: f49b6cf73bfc2478c8230ad416441a5af8026cca
     groups:
     - lvgl
     - middleware
