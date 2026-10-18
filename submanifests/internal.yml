@@ -145,7 +145,7 @@ manifest:
       has_examples: true
   - name: mcu-sdk-devices-int
     path: mcuxsdk/devices_int
-    revision: 189234dcff9f6983e250faffac41ada5dac336e8
+    revision: 874f8daf44b070c7fc18c3adc37867fdb833ca2e
     groups:
     - bifrost
     userdata:
