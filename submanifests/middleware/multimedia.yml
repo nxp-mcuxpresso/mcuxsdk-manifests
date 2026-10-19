@@ -42,7 +42,7 @@ manifest:
       display_name: vglite sdk
       description: Integration layer for the vglite graphics library
     path: mcuxsdk/middleware/vglite/vglite_sdk
-    revision: 5a2f276682751f87e7519b258a2f7a3a24abfd37
+    revision: 37145e4d77d7617414daa322d09737244f129e3a
     groups:
     - vglite
     - middleware
@@ -55,7 +55,7 @@ manifest:
       display_name: flexgpu
       description: FlexGPU driver library
     path: mcuxsdk/middleware/flexgpu
-    revision: dfd3fa5e40145fc2558799809e69ddaa0bdf936b
+    revision: d3c1716f3c80d45f9e7453e8c8a625654e2b3074
     groups:
     - flexgpu
     - middleware
