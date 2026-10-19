@@ -56,12 +56,12 @@ manifest:
   - name: bluetooth
     userdata:
       owner: mihai-octavian.urzica@nxp.com
-      track_branch: develop/main
+      track_branch: release/26.06.00
       branch_flow: false
       display_name: Wireless BLE stack
       description: BLE
     path: mcuxsdk/middleware/wireless/bluetooth
-    revision: 9887287cf7a5f10f376143782475f3b02c7695e3
+    revision: d59a89acf949d374c8fa3b5e8e72b7d7d4f321d9
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-bluetooth-host
     groups:
     - bluetooth
