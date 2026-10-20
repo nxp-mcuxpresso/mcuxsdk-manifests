@@ -29,7 +29,7 @@ manifest:
       display_name: vglite
       description: vglite lib
     path: mcuxsdk/middleware/vglite/driver
-    revision: c922f96bcaf9755d65b9a17dc0e4b9e6e2b5ccc4
+    revision: d4bba6e3fbf10747b9427dbfc69adc69adc1911f
     groups:
     - vglite
     - middleware
@@ -42,7 +42,7 @@ manifest:
       display_name: vglite sdk
       description: Integration layer for the vglite graphics library
     path: mcuxsdk/middleware/vglite/vglite_sdk
-    revision: 37145e4d77d7617414daa322d09737244f129e3a
+    revision: 11d9126e65bb3b81d5c813c2de95eed8b378628c
     groups:
     - vglite
     - middleware
@@ -162,12 +162,12 @@ manifest:
   - name: openvg
     userdata:
       owner: camelia.groza@nxp.com
-      track_branch: mcux_main
+      track_branch: main
       branch_flow: false
       display_name: openvg
       description: openvg lib
     path: mcuxsdk/middleware/openvg
-    revision: 7dd80ea4ee9a817d806a6a54867be790a38b83cb
+    revision: d21b68ba180db77cbe27a7732691d75af2153b7b
     url: https://github.com/nxp-mcuxpresso/mcux-openvg
     groups:
     - openvg
