@@ -55,7 +55,7 @@ manifest:
       display_name: RPMsg-Lite
       description: Open Asymmetric Multi Processing (OpenAMP) framework project
   - name: erpc
-    revision: af0d9945ed0f0075019a0a30c24ebc27410a911c
+    revision: e07c7fe6d7376e368c0e9baae788694225ff88fa
     path: mcuxsdk/middleware/multicore/erpc
     url: https://github.com/EmbeddedRPC/erpc
     groups:
