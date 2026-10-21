@@ -38,11 +38,11 @@ manifest:
     repo-path: llhttp
     userdata:
       owner: michal.chromec@nxp.com
-      track_branch: mcux_main
+      track_branch: mcux_release/26.12.00-pvw2
       branch_flow: false
       display_name: llhttp
       description: HTTP parser in LLVM IR
     path: mcuxsdk/middleware/llhttp
-    revision: 711ee97579c82568789426f432827175533a56c5
+    revision: 66ea1e7c28123f6b9d7596f6bf1b986e8a159292
     groups:
     - aws_iot
