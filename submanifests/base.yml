@@ -12,7 +12,7 @@ manifest:
   - name: bifrost
     path: bifrost
     remote: nxp-zephyr
-    revision: 2c722c77a671389cb0149e4733eac6503c3a495b
+    revision: 891ea525ec480c3e07540479156416b95294749a
     west-commands: scripts/west_commands.yml
     groups:
     - bifrost
@@ -59,7 +59,7 @@ manifest:
       description: System View Description (SVD) files for NXP MCU devices, providing
         detailed peripheral register definitions
   - name: mcu-sdk-examples
-    revision: ffa901f0a93ae19fb528d0e1c739d56fda7575a2
+    revision: 59874634611359ae8c1a845e570663481ca6aa58
     repo-path: mcuxsdk-examples
     path: mcuxsdk/examples
     groups:
