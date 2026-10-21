@@ -11,7 +11,7 @@ manifest:
   projects:
   - name: freertos-kernel
     path: mcuxsdk/rtos/freertos/freertos-kernel
-    revision: d2d6ea0453babce99058d206358822274198b925
+    revision: 5fdaa0faa501d9f3c530f717cc4494228f50a905
     groups:
     - freertos
     - rtos
@@ -25,7 +25,7 @@ manifest:
   - name: freertos-kernel-upstream
     url: https://github.com/FreeRTOS/FreeRTOS-Kernel.git
     path: mcuxsdk/rtos/freertos/freertos-kernel-upstream
-    revision: 3a22924e0a9ddbbc8b0758881c33b3422a5cc20d
+    revision: 640d0c43705e64cd53f46b31d882de6cd8433933
     groups:
     - freertos
     - rtos
