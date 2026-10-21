@@ -198,7 +198,7 @@ manifest:
       track_branch: main
       branch_flow: false
     path: mcuxsdk/components/crypto_benchmark
-    revision: 476427922a935cf9f2ba387e694f72bf63b7e9b0
+    revision: 9fbc2e79d9b687125ac3a0086ec264b8429e66bd
     groups:
     - bifrost
   - name: bluetooth_private
