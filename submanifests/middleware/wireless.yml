@@ -17,7 +17,7 @@ manifest:
       display_name: Wireless Connectivity Framework
       description: Abstraction and Integration Layer for the connectivity Stacks,
         MAC and Link Layers
-    revision: 0c1f58e75e0953cf1acd573ba94f3b574be414ac
+    revision: 7976264efdb20ba575130a4307f69d0d249f2879
     path: mcuxsdk/middleware/wireless/framework
     groups:
     - connectivity-framework
@@ -47,7 +47,7 @@ manifest:
       display_name: Wireless BLE Controller
       description: wireless ble_controller middleware
     path: mcuxsdk/middleware/wireless/ble_controller
-    revision: 79643fa2902466b91e863bf8af41a56eabd5d7ad
+    revision: 1f1f08900d62d03b7d7d9d5da38e24ea915df758
     groups:
     - ble_controller
     - middleware
@@ -61,7 +61,7 @@ manifest:
       display_name: Wireless BLE stack
       description: BLE
     path: mcuxsdk/middleware/wireless/bluetooth
-    revision: 4fe3b0ec6a63dda607bca1bf75315d67a7aa4dfe
+    revision: be6dc10ff76b996d908bc0f9796f0f4faa5c39ed
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-bluetooth-host
     groups:
     - bluetooth
@@ -76,7 +76,7 @@ manifest:
       display_name: Wireless XCVR Driver
       description: Transceiver Driver for 2.4GHz narrowband radios
     path: mcuxsdk/middleware/wireless/XCVR
-    revision: da421532a69375ebd3ddbcdde1026009d5fe2071
+    revision: f99928d2cd4297c48152a2b39ee8e88d37b36d41
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-xcvr
     groups:
     - XCVR
@@ -102,7 +102,7 @@ manifest:
       display_name: IEEE 802.15.4 MACPHY Software
       description: Software implementation for the IEEE 802.15.4 MACPHY
     path: mcuxsdk/middleware/wireless/ieee-802.15.4
-    revision: d27f62bde6b981c269777c88dac630486a1a4332
+    revision: 9fc9a7e2172d2b098c80bf6550f0b10633f12b13
     repo-path: mcux-sdk-middleware-ieee_802.15.4
     groups:
     - ieee-802.15.4
@@ -116,7 +116,7 @@ manifest:
       display_name: Bluetooth and Bluetooth Low Energy Host Stack
       description: Bluetooth and Bluetooth Low Energy Host Stack.
     path: mcuxsdk/middleware/wireless/ethermind
-    revision: 5371964dabf0c5fbb39d5b00b828c68603bd4e97
+    revision: e53f6c87dfb51fa8e11f7f612877feca0dac0ed2
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-ethermind
     groups:
     - ethermind
@@ -141,7 +141,7 @@ manifest:
       display_name: RW61X Firmware Binary
       description: WIFI, BLE and 15.4 Firmware Binaries.
     path: mcuxsdk/components/conn_fwloader/fw_bin
-    revision: 0984c6b8ed11af74b4e1b2bdbf91f61c7afe5775
+    revision: c63737e8be8f2cf29d99071498f8c7cdc3831cf1
     url: https://github.com/NXP/wifi_nb_fw
     groups:
     - fw_bin
@@ -167,7 +167,7 @@ manifest:
       display_name: wpa_supplicant-rtos
       description: wpa_supplicant-rtos
     path: mcuxsdk/middleware/wireless/wpa_supplicant-rtos
-    revision: 2f2547c8e984873edc27136fc1535bac385be49c
+    revision: 69b9f9d0cc5bcddf6bef2043f4e0f30834df16ad
     groups:
     - wpa_supplicant-rtos
     - wifi_nxp
