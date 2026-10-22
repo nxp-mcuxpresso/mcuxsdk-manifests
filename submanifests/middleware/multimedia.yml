@@ -55,7 +55,7 @@ manifest:
       display_name: flexgpu
       description: FlexGPU driver library
     path: mcuxsdk/middleware/flexgpu
-    revision: d3c1716f3c80d45f9e7453e8c8a625654e2b3074
+    revision: f42c44857b0572fd1d2299721882575be824c851
     groups:
     - flexgpu
     - middleware
