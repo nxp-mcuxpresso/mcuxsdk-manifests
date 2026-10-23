@@ -58,7 +58,7 @@ manifest:
       branch_flow: false
   - name: sdk_generator
     path: mcuxsdk/ecosystem/sdk_generator
-    revision: 6f3c4e33d399365b01f8ac2cf653bcc34d3739e2
+    revision: 99bb248f0ec0021ffc5458c3a6d2238c2aa246a5
     submodules:
     - path: modules/manifest_schema
     groups:
