@@ -10,7 +10,7 @@ manifest:
     remote: nxp-mcuxpresso
   projects:
   - name: mcux-devices-lpc
-    revision: 6e1746f5a1b7f626da330b8e0a0b73c20bcab923
+    revision: 046a7826a00d2c0c9ca3ca9f1cf5ca799bcacb42
     path: mcuxsdk/devices/LPC
     groups:
     - core
