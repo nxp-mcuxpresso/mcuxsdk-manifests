@@ -69,7 +69,7 @@ manifest:
       branch_flow: false
   - name: MIR
     path: mcuxsdk/MIR
-    revision: 3f9a83d096ccfa78163aaeecb2423c776b3a04c4
+    revision: 258b6adbf584551f4d4366580413e3e314a9bf98
     groups:
     - bifrost
     userdata:
