@@ -117,7 +117,7 @@ manifest:
       branch_flow: false
   - name: fw_v19_nb
     path: mcuxsdk/middleware/wireless/fw_v19_nb
-    revision: 912b27ba9cce4f225a32823a5dbd9d24eddc32b8
+    revision: 1a5255e45c24a2b1ca4ca5074bd84f89dc02323d
     groups:
     - bifrost
     - fw_v19_nb
@@ -169,7 +169,7 @@ manifest:
       track_branch: main
       branch_flow: false
     path: mcuxsdk/middleware/wireless/ieee-802.15.4_private
-    revision: 9fa84150f014660bf8eb833248677fac8a59bd23
+    revision: 8d1d7c92e59691ecaffbf9e9001a25366b0f5331
     repo-path: mcux-sdk-middleware-ieee_802.15.4-int
     groups:
     - bifrost
@@ -207,7 +207,7 @@ manifest:
       track_branch: develop/main
       branch_flow: false
     path: mcuxsdk/middleware/wireless/bluetooth_private
-    revision: a4892f4b771aa76105af60fb4715fc47454b41e1
+    revision: d985efb2f487fa64e8492a6551d77911792bfaa8
     repo-path: mcux-sdk-middleware-bluetooth-int
     groups:
     - bifrost
@@ -218,7 +218,7 @@ manifest:
       track_branch: master
       branch_flow: false
     path: mcuxsdk/middleware/wireless/ble_cs_algo_private
-    revision: 28c60fb0baf7db7f168ecbe63a7f8b71e41cea5a
+    revision: 869bdcf494268a4073ea6e000efa93ef7630d162
     repo-path: mcux-sdk-middleware-ble_cs_algo-int
     groups:
     - bifrost
@@ -240,7 +240,7 @@ manifest:
       track_branch: main
       branch_flow: false
     path: mcuxsdk/middleware/wireless/ble_cs_algo_restricted_private
-    revision: a05fbf65fc06b172009b33f62a0fd7f2add442ea
+    revision: 658b3eea5033fbeb8526954d846a2c4bedfac92f
     repo-path: mcux-sdk-middleware-ble_cs_algo_restricted-int
     groups:
     - bifrost
