@@ -136,7 +136,7 @@ manifest:
       branch_flow: false
   - name: mcu-sdk-examples-int
     path: mcuxsdk/examples_int
-    revision: e9c33d8ee64714d2b76e2de40210109ecb312938
+    revision: 0e8bb9639115d0eeea45c4d1f63ef791650cbd6b
     groups:
     - bifrost
     userdata:
