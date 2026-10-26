@@ -10,7 +10,7 @@ manifest:
     remote: nxp-mcuxpresso
   projects:
   - name: maestro
-    revision: 578c17384a9958df495eaceb58f26afde3f6dc0f
+    revision: e4940480c2a8c93c907fdd0b88b0ec76b6ad0108
     path: mcuxsdk/middleware/audio_voice/maestro
     groups:
     - maestro
@@ -93,7 +93,7 @@ manifest:
       description: NXP decoder, encoder and processing libraries for MCU integrated
         and demonstrated in Maestro audio framework
     path: mcuxsdk/middleware/audio_voice/components
-    revision: ed2500441ddf74db82f68fae6b90bff8bf2c356f
+    revision: c54e5030d6208b25958ce457dcc197f899ecdfa0
     groups:
     - audio-voice-components
     - audio_voice
