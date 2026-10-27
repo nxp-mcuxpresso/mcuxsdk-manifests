@@ -116,7 +116,7 @@ manifest:
       display_name: Bluetooth and Bluetooth Low Energy Host Stack
       description: Bluetooth and Bluetooth Low Energy Host Stack.
     path: mcuxsdk/middleware/wireless/ethermind
-    revision: e53f6c87dfb51fa8e11f7f612877feca0dac0ed2
+    revision: 5d71512b41e7a4e68befc4cb1263aacdb866c13b
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-ethermind
     groups:
     - ethermind
