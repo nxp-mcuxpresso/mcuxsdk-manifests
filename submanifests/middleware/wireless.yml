@@ -90,7 +90,7 @@ manifest:
       branch_flow: false
       has_examples: true
     path: mcuxsdk/middleware/edgefast_open
-    revision: a26c79c83b929a28381ceee8f4928c9c84bf5bf1
+    revision: 6798d6f0e3bcc782d6f2ad386c1ec8a65b52581a
     repo-path: edgefast-open
     groups:
     - edgefast_open
@@ -129,7 +129,7 @@ manifest:
       display_name: NXP Wi-Fi
       description: NXP Wi-Fi
     path: mcuxsdk/middleware/wifi_nxp
-    revision: 9d3864459c3bebd48e638541a30881dbac341c2e
+    revision: 577df396a9b584c92fa533cfdce86bde14fc68e0
     url: https://github.com/NXP/wifi_nxp
     groups:
     - wifi_nxp
