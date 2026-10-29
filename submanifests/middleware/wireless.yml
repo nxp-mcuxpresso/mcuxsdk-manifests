@@ -90,7 +90,7 @@ manifest:
       branch_flow: false
       has_examples: true
     path: mcuxsdk/middleware/edgefast_open
-    revision: 6798d6f0e3bcc782d6f2ad386c1ec8a65b52581a
+    revision: dedc765b009ac128228238be227dc23615b9c75f
     repo-path: edgefast-open
     groups:
     - edgefast_open
@@ -129,7 +129,7 @@ manifest:
       display_name: NXP Wi-Fi
       description: NXP Wi-Fi
     path: mcuxsdk/middleware/wifi_nxp
-    revision: 577df396a9b584c92fa533cfdce86bde14fc68e0
+    revision: a4354c7fdbd256f030d7904a145f21400c4782c9
     url: https://github.com/NXP/wifi_nxp
     groups:
     - wifi_nxp
@@ -167,7 +167,7 @@ manifest:
       display_name: wpa_supplicant-rtos
       description: wpa_supplicant-rtos
     path: mcuxsdk/middleware/wireless/wpa_supplicant-rtos
-    revision: 69b9f9d0cc5bcddf6bef2043f4e0f30834df16ad
+    revision: ebcdb95d175d28f158a1a9717a07014f07336493
     groups:
     - wpa_supplicant-rtos
     - wifi_nxp
@@ -179,6 +179,6 @@ manifest:
       display_name: coex
       description: coex examples for NXP RW612 SoC
     path: mcuxsdk/middleware/wireless/coex
-    revision: 3ab94229c8725c940be404dfbafbd09a95d69d36
+    revision: 468eb9cae4568aa7295db56228e505348ba54324
     groups:
     - coex
