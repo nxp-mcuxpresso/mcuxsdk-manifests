@@ -24,7 +24,7 @@ manifest:
       description: Cryptographic library running on NXP ELS and PKC Crypto Hardware
         IP
     path: mcuxsdk/components/els_pkc
-    revision: cbde1b532e5b1d83afe82ebf4feba099f4c1015a
+    revision: c78cbde78712919ace3468ade1c01a3195b725f3
     url: https://github.com/NXP/els_pkc
     groups:
     - security
