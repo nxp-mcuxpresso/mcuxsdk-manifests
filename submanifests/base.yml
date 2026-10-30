@@ -22,7 +22,7 @@ manifest:
   - name: core
     path: mcuxsdk/
     repo-path: mcuxsdk-core
-    revision: 9f7fb5cb59b12043d25153c40ba1cef2b05b9120
+    revision: 1619b2b69db361fcef31e61b658cdf80896357aa
     west-commands: scripts/west_commands.yml
     groups:
     - core
@@ -59,7 +59,7 @@ manifest:
       description: System View Description (SVD) files for NXP MCU devices, providing
         detailed peripheral register definitions
   - name: mcu-sdk-examples
-    revision: de4329c2fa4b7af5d523a2d9cd8fe88e58a96ed7
+    revision: 6b74ea0ec61e9d59a6df1ceea5a8db064d4d8835
     repo-path: mcuxsdk-examples
     path: mcuxsdk/examples
     groups:
@@ -74,7 +74,7 @@ manifest:
         integration.
   - name: mcu-sdk-components
     repo-path: mcux-component
-    revision: 25ed3334f2ef58756633e53e93112cc3b60e3d26
+    revision: 02af58753b473e781ad359d7684ebae28b57dd1e
     path: mcuxsdk/components
     groups:
     - components
