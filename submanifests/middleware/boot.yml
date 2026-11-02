@@ -24,7 +24,7 @@ manifest:
     - middleware
   - name: mcu_bootloader
     repo-path: mcuxsdk-middleware-bootloader
-    revision: a67416e23ca4789538675eba2b893839886b5e58
+    revision: f0ee0f1ad7428fc000415b6c626720fbb81bc063
     path: mcuxsdk/middleware/mcu_bootloader
     userdata:
       owner: shibin.yang@nxp.com
