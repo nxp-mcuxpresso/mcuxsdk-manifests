@@ -36,7 +36,7 @@ manifest:
   - name: CMSIS
     repo-path: mcu-sdk-cmsis
     path: mcuxsdk/arch/arm/CMSIS
-    revision: 6cadb0dd51370a6460989b60cc94755316da9714
+    revision: 03a867f2e008f57f6e5e241cd3b9d845ab96c084
     groups:
     - core
     - ble_nxp
@@ -59,7 +59,7 @@ manifest:
       description: System View Description (SVD) files for NXP MCU devices, providing
         detailed peripheral register definitions
   - name: mcu-sdk-examples
-    revision: e2d9cc427e819c8ae811b17ea1b562e117385f16
+    revision: 5bb90e88506a911ab1b698c0f46b1c9ebe2942e4
     repo-path: mcuxsdk-examples
     path: mcuxsdk/examples
     groups:
@@ -74,7 +74,7 @@ manifest:
         integration.
   - name: mcu-sdk-components
     repo-path: mcux-component
-    revision: 02af58753b473e781ad359d7684ebae28b57dd1e
+    revision: da63cf3297b1d186c6f36de0f10e5dd2ee80831c
     path: mcuxsdk/components
     groups:
     - components

@@ -24,7 +24,7 @@ manifest:
       description: Cryptographic library running on NXP ELS and PKC Crypto Hardware
         IP
     path: mcuxsdk/components/els_pkc
-    revision: c78cbde78712919ace3468ade1c01a3195b725f3
+    revision: 388208f70ddc9e7a34780a008be3aab845654706
     url: https://github.com/NXP/els_pkc
     groups:
     - security
@@ -108,7 +108,7 @@ manifest:
     remote: nxp
     repo-path: el2go-agent
     path: mcuxsdk/middleware/nxp_iot_agent
-    revision: c27b1cbb4f6f9967262cfb0955be85f0a6addef1
+    revision: e32b25dd50418b47b49d2957ad90983c1f129aa1
     groups:
     - nxp_iot_agent
     - security
@@ -123,7 +123,7 @@ manifest:
     path: mcuxsdk/middleware/tfm/tf-m
     remote: nxp
     repo-path: nxp_tf-m
-    revision: 74203f67e9b864b9650b4a835ec98ffbd3dd033e
+    revision: 17c04bc2502956c5e44b64d312249541e5fd08ad
     groups:
     - tfm
   - name: psa_crypto_driver
@@ -135,7 +135,7 @@ manifest:
       description: PSA crypto driver interface to use cryptographic library running
         on NXP crypto Hardware IP
     path: mcuxsdk/components/psa_crypto_driver
-    revision: b8cf753b87b4685ef59ead4a4ed42e5552d4a107
+    revision: f33f3c439fff4713ddf9dca9bce33c9eb5a23069
     url: https://github.com/NXP/psa_crypto_driver
     groups:
     - psa_crypto_driver
@@ -163,7 +163,7 @@ manifest:
     path: mcuxsdk/middleware/tfm/psa-arch-tests
     remote: nxp
     repo-path: nxp_psa_arch_test
-    revision: a136e2b645a83ee1b51b5a70693e7c2a0101bef5
+    revision: 87aa8971de888cbb2d4e38183620e4703b7259bc
     groups:
     - tfm
     - security
@@ -243,7 +243,7 @@ manifest:
       track_branch: mcux_tf_psa_crypto_v1.2.0
       branch_flow: false
     path: mcuxsdk/middleware/mbedtls/tf-psa-crypto
-    revision: c11da6b574707d5e43567eafc8c693302fe8826d
+    revision: 3648f5e2b7d9379fff9087fd661a3995c67c8e77
     remote: nxp-mcuxpresso
     groups:
     - psa_crypto_driver
