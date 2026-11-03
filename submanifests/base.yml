@@ -74,7 +74,7 @@ manifest:
         integration.
   - name: mcu-sdk-components
     repo-path: mcux-component
-    revision: da63cf3297b1d186c6f36de0f10e5dd2ee80831c
+    revision: 583f0038c112259f8fe4af9f310d9e18b37096ea
     path: mcuxsdk/components
     groups:
     - components
