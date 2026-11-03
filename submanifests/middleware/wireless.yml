@@ -167,7 +167,7 @@ manifest:
       display_name: wpa_supplicant-rtos
       description: wpa_supplicant-rtos
     path: mcuxsdk/middleware/wireless/wpa_supplicant-rtos
-    revision: ebcdb95d175d28f158a1a9717a07014f07336493
+    revision: f7b62f7bb6e4faf116fb3c2311600affaf226c5b
     groups:
     - wpa_supplicant-rtos
     - wifi_nxp
