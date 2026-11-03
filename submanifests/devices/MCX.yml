@@ -10,7 +10,7 @@ manifest:
     remote: nxp-mcuxpresso
   projects:
   - name: mcux-devices-mcx
-    revision: d5629d5fa9a7762d482f7e34f23a14da3a62f9a6
+    revision: 2c7546b6c84022a881330c376f813fffc15ad882
     path: mcuxsdk/devices/MCX
     groups:
     - core
