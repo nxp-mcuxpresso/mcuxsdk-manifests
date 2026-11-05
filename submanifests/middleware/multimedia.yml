@@ -93,7 +93,7 @@ manifest:
       description: NXP decoder, encoder and processing libraries for MCU integrated
         and demonstrated in Maestro audio framework
     path: mcuxsdk/middleware/audio_voice/components
-    revision: c54e5030d6208b25958ce457dcc197f899ecdfa0
+    revision: 2ad21212fa190e5f37a1a1433f93d33eceaa44da
     groups:
     - audio-voice-components
     - audio_voice
