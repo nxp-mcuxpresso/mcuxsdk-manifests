@@ -29,7 +29,7 @@ manifest:
       display_name: vglite
       description: vglite lib
     path: mcuxsdk/middleware/vglite/driver
-    revision: d4bba6e3fbf10747b9427dbfc69adc69adc1911f
+    revision: ae70ec2a22ec4831517b3b7b64e7e8fe2713c284
     groups:
     - vglite
     - middleware
