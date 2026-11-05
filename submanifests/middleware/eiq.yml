@@ -50,7 +50,8 @@ manifest:
     - eiq
     - middleware
   - name: mcuxsdk-middleware-executorch
-    submodules: true
+    submodules:
+    - path: third-party/flatbuffers
     userdata:
       owner: xuelin.shi@nxp.com
       track_branch: release/mcux-full
