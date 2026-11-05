@@ -135,7 +135,7 @@ manifest:
       description: PSA crypto driver interface to use cryptographic library running
         on NXP crypto Hardware IP
     path: mcuxsdk/components/psa_crypto_driver
-    revision: 26990cbc1d21b1639d9ec8e4fe842c6de85c5c16
+    revision: 55e655273be11a91f5509045887c357344a06c6b
     url: https://github.com/NXP/psa_crypto_driver
     groups:
     - psa_crypto_driver
@@ -218,7 +218,7 @@ manifest:
       description: Cryptographic library running on NXP SGI and PKC Crypto Hardware
         IP
     path: mcuxsdk/components/sgi_pkc
-    revision: 331fa6b28cc2222ab7ff082070b3b4f9f0789987
+    revision: 17d1ea8b78029793af500f8ab7c90ef238b9c330
     url: https://github.com/nxp-mcuxpresso/sgi_pkc
     groups:
     - security
@@ -243,7 +243,7 @@ manifest:
       track_branch: mcux_tf_psa_crypto_v1.2.0
       branch_flow: false
     path: mcuxsdk/middleware/mbedtls/tf-psa-crypto
-    revision: 3648f5e2b7d9379fff9087fd661a3995c67c8e77
+    revision: bbae59be7bf024292820961eaba438466ad58335
     remote: nxp-mcuxpresso
     groups:
     - psa_crypto_driver
