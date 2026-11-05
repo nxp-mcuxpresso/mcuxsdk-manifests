@@ -17,7 +17,7 @@ manifest:
       display_name: Wireless Connectivity Framework
       description: Abstraction and Integration Layer for the connectivity Stacks,
         MAC and Link Layers
-    revision: a6500b60b71248d7603c1d75a0824dc030bfc705
+    revision: 406007079d2499bc68bdf3beed362a4f20373b68
     path: mcuxsdk/middleware/wireless/framework
     groups:
     - connectivity-framework
@@ -102,7 +102,7 @@ manifest:
       display_name: IEEE 802.15.4 MACPHY Software
       description: Software implementation for the IEEE 802.15.4 MACPHY
     path: mcuxsdk/middleware/wireless/ieee-802.15.4
-    revision: ff4e9731af79b4c4b21569abdfb81e047dfcb306
+    revision: ba3a3b3920a9e8a4e5409b7d17f4b47799c4259e
     repo-path: mcux-sdk-middleware-ieee_802.15.4
     groups:
     - ieee-802.15.4
