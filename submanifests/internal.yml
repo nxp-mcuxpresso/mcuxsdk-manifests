@@ -34,7 +34,7 @@ manifest:
       branch_flow: true
   - name: sdk_components
     path: mcuxsdk/ecosystem/sdk_generator/modules/sdk_components
-    revision: e8d5be6bbd6643374a68ec8f6b9e7c5f334e461a
+    revision: master
     groups:
     - bifrost
     userdata:
