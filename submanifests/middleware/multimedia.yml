@@ -42,7 +42,7 @@ manifest:
       display_name: vglite sdk
       description: Integration layer for the vglite graphics library
     path: mcuxsdk/middleware/vglite/vglite_sdk
-    revision: 11d9126e65bb3b81d5c813c2de95eed8b378628c
+    revision: ca65ff84e8de76933c3e08db0d0f741ce9294863
     groups:
     - vglite
     - middleware
@@ -67,7 +67,7 @@ manifest:
       display_name: lvgl
       description: lvgl graphics library
     path: mcuxsdk/middleware/lvgl
-    revision: f49b6cf73bfc2478c8230ad416441a5af8026cca
+    revision: eba09cef6f9d428ecccb4e4a40ea5c29fc6b2c14
     groups:
     - lvgl
     - middleware
@@ -167,7 +167,7 @@ manifest:
       display_name: openvg
       description: openvg lib
     path: mcuxsdk/middleware/openvg
-    revision: d21b68ba180db77cbe27a7732691d75af2153b7b
+    revision: f7cd7cf1b57085d0eba316b5237cb7c31d1201c0
     url: https://github.com/nxp-mcuxpresso/mcux-openvg
     groups:
     - openvg
