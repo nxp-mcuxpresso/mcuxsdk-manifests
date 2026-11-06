@@ -41,7 +41,7 @@ manifest:
       display_name: MCMGR
       description: Multicore manager
   - name: rpmsg-lite
-    revision: a56831c1c77ca718124aa696031998be81178637
+    revision: 40e7219b911c4740322bd03168900cf14205c959
     path: mcuxsdk/middleware/multicore/rpmsg-lite
     url: https://github.com/nxp-mcuxpresso/rpmsg-lite
     groups:
@@ -50,7 +50,7 @@ manifest:
     - ble_nxp
     userdata:
       owner: tomas.galbicka@nxp.com
-      track_branch: main
+      track_branch: release/26.12.00-pvw2
       branch_flow: false
       display_name: RPMsg-Lite
       description: Open Asymmetric Multi Processing (OpenAMP) framework project
