@@ -47,7 +47,7 @@ manifest:
       display_name: Wireless BLE Controller
       description: wireless ble_controller middleware
     path: mcuxsdk/middleware/wireless/ble_controller
-    revision: eeb44dba0a584084f4d24ba9130c7c29e26971b1
+    revision: 96dc2355fa73216629c22cd4e7dfc693bbe1964d
     groups:
     - ble_controller
     - middleware
@@ -61,7 +61,7 @@ manifest:
       display_name: Wireless BLE stack
       description: BLE
     path: mcuxsdk/middleware/wireless/bluetooth
-    revision: 4585353c2f1e91642628719efa879f3723e31675
+    revision: 735996152e9f287351421bc183aea4ff1a722f82
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-bluetooth-host
     groups:
     - bluetooth
@@ -76,7 +76,7 @@ manifest:
       display_name: Wireless XCVR Driver
       description: Transceiver Driver for 2.4GHz narrowband radios
     path: mcuxsdk/middleware/wireless/XCVR
-    revision: 8207b8286c2e6a6e10aae9f44d11feb1c71047a3
+    revision: 3373d05a1366cccc41c2cdccf49a1bc5d893c57a
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-xcvr
     groups:
     - XCVR
@@ -102,7 +102,7 @@ manifest:
       display_name: IEEE 802.15.4 MACPHY Software
       description: Software implementation for the IEEE 802.15.4 MACPHY
     path: mcuxsdk/middleware/wireless/ieee-802.15.4
-    revision: fe04e8e19bf3ff9b9f7f050514dc705c5c97d36d
+    revision: c773217600fbc3004138f8a63fb1fd0270ba5d78
     repo-path: mcux-sdk-middleware-ieee_802.15.4
     groups:
     - ieee-802.15.4
