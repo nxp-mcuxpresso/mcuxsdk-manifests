@@ -115,7 +115,7 @@ manifest:
   - name: tfm
     userdata:
       owner: waqar.tahir@nxp.com
-      track_branch: mcux_main
+      track_branch: release/26.12.00-pvw2
       branch_flow: false
       has_examples: true
       display_name: TFM
@@ -123,7 +123,7 @@ manifest:
     path: mcuxsdk/middleware/tfm/tf-m
     remote: nxp
     repo-path: nxp_tf-m
-    revision: 74203f67e9b864b9650b4a835ec98ffbd3dd033e
+    revision: ccd2c2ee5fd92e63dbc3c523bd3966e9a7f5f251
     groups:
     - tfm
   - name: psa_crypto_driver
