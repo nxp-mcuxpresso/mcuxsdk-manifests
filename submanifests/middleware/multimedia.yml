@@ -50,12 +50,12 @@ manifest:
     repo-path: flexgpu
     userdata:
       owner: camelia.groza@nxp.com
-      track_branch: release/26.12.00-pvw2
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: flexgpu
       description: FlexGPU driver library
     path: mcuxsdk/middleware/flexgpu
-    revision: f42c44857b0572fd1d2299721882575be824c851
+    revision: eaaa7d0342a4053c8bca7448f29143e79faa5d29
     groups:
     - flexgpu
     - middleware
