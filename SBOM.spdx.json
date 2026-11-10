@@ -2,20 +2,20 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-04-09T03:11:35Z",
+    "created": "2026-11-10T02:25:08Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.26"
+    "licenseListVersion": "3.28"
   },
-  "name": "mcuxsdk-manifests-v26.06.00",
+  "name": "mcuxsdk-manifests-v26.12.00",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/90653d91-2d08-4645-ad27-5d9806ebfc08",
+  "documentNamespace": "https://nxp.com/spdx/8e55cdcc-2945-4f8b-beb8-86dfc2cf2135",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-90653d91-2d08-4645-ad27-5d9806ebfc08",
+      "SPDXID": "SPDXRef-package-8e55cdcc-2945-4f8b-beb8-86dfc2cf2135",
       "name": "mcuxsdk-manifests",
-      "versionInfo": "v26.06.00",
+      "versionInfo": "v26.12.00",
       "licenseConcluded": "(BSD-3-Clause)",
       "licenseDeclared": "(BSD-3-Clause)",
       "downloadLocation": "https://github.com/nxp-mcuxpresso/mcuxsdk-manifests",
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-90653d91-2d08-4645-ad27-5d9806ebfc08"
+      "relatedSpdxElement": "SPDXRef-package-8e55cdcc-2945-4f8b-beb8-86dfc2cf2135"
     }
   ]
 }
