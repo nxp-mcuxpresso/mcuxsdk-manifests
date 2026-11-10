@@ -94,7 +94,7 @@ manifest:
     remote: nxp
     repo-path: nxp_mbedtls
     path: mcuxsdk/middleware/mbedtls3x
-    revision: cddfea73fed0bc25cbcccbc4a5137761252a7ae9
+    revision: 392ab2dd6cd36d5ed7ef05026bd0a66e448fca92
     groups:
     - mbedtls3x
     - security
@@ -135,7 +135,7 @@ manifest:
       description: PSA crypto driver interface to use cryptographic library running
         on NXP crypto Hardware IP
     path: mcuxsdk/components/psa_crypto_driver
-    revision: 55e655273be11a91f5509045887c357344a06c6b
+    revision: 181ebb74544c062e3cc2067422018eea6d1306bf
     url: https://github.com/NXP/psa_crypto_driver
     groups:
     - psa_crypto_driver
@@ -243,7 +243,7 @@ manifest:
       track_branch: mcux_tf_psa_crypto_v1.2.0
       branch_flow: false
     path: mcuxsdk/middleware/mbedtls/tf-psa-crypto
-    revision: bbae59be7bf024292820961eaba438466ad58335
+    revision: 729b3e64f3b627b7a325d21ec72799c6b423a501
     remote: nxp-mcuxpresso
     groups:
     - psa_crypto_driver
