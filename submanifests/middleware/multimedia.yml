@@ -143,7 +143,7 @@ manifest:
       branch_flow: false
       display_name: PNG decoder
       description: PNG decoder
-    revision: d26b03455204dba1a40ecf97d2b5d472d757f585
+    revision: 528386486e4aaad12ed8dd566c0b552010ae5324
     path: mcuxsdk/middleware/pngdec
     url: https://github.com/nxp-mcuxpresso/PNGdec/
     groups:
