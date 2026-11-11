@@ -25,7 +25,7 @@ manifest:
     - usb
     - middleware
   - name: lwip
-    revision: d9c988d790882bfa70f1088153a3aeaca59b8257
+    revision: 856d29ffa3fdd2f82e35a443258df0fa6398a7be
     path: mcuxsdk/middleware/lwip
     groups:
     - lwip
