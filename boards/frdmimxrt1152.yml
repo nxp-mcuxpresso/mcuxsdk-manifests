@@ -15,6 +15,7 @@ example_list:
 - lvgl_examples
 - lwip_examples
 - mbedtls_examples
+- openvg_examples
 - ota_examples
 - sdmmc_examples
 - soem_examples
@@ -57,6 +58,7 @@ repo_list:
 - mcuxsdk-tool-data
 - motor_control
 - openh264
+- openvg
 - pkcs11
 - pngdec
 - psa_crypto_driver
