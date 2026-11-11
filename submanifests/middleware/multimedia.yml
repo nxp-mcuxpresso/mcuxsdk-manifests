@@ -132,7 +132,7 @@ manifest:
       branch_flow: false
       display_name: JPEG library
       description: JPEG library
-    revision: 4b0526717f28b4a4e44417478cfb8770fbc2110d
+    revision: 782ed498ebe580d2c850dbb4314b0e526e20467e
     path: mcuxsdk/middleware/libjpeg
     groups:
     - libjpeg
