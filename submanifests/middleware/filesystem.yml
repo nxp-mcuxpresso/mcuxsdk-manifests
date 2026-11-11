@@ -40,7 +40,7 @@ manifest:
       display_name: nand flash management stack
       description: nand flash management stack
     path: mcuxsdk/middleware/dhara
-    revision: 85b15c57afa7c9c660036560032372bfc71b7d11
+    revision: 5fe25d31a3a7c8a4a5c9802414de6d2aff7d9335
     groups:
     - dhara
   - name: littlefs
