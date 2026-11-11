@@ -45,7 +45,7 @@ manifest:
       branch_flow: false
       display_name: LIN Stack
       description: LIN Stack middleware
-    revision: d77d78a06b369a99cad1e63b9d7c442c55a27265
+    revision: d1787306da426f00510c92651972f0cd87bf9fac
     groups:
     - lin_stack
     - middleware
