@@ -98,3 +98,14 @@ manifest:
       branch_flow: false
       display_name: mstp-lib
       description: mstp/rstp protocol stack
+  - name: lldpd
+    repo-path: lldpd
+    revision: 84a8ecf0542095469077e17f3ecb976d9db88f74
+    path: mcuxsdk/middleware/lldpd
+    groups:
+    - middleware
+    userdata:
+      track_branch: mcux_main
+      branch_flow: false
+      display_name: LLDP
+      description: Link Layer Discovery Protocol daemon
