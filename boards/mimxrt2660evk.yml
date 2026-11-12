@@ -1,5 +1,6 @@
 example_list:
 - audio_examples
+- bootloader_examples
 - component_examples
 - demo_apps
 - display_examples
@@ -17,10 +18,8 @@ example_list:
 - ota_examples
 - sdmmc_examples
 - usb_examples
+- vglite_examples
 - wifi_examples
-
-
-
 
 # Package tailoring: trim devices/ and drivers/ to only what this board needs.
 # Derived from device Kconfig.chip IP support variants (via MIR board->device mapping).
@@ -112,6 +111,7 @@ repo_list:
 - edgefast_open
 - edgelock
 - fatfs
+- flexgpu
 - freemaster
 - freertos-kernel
 - freertos-kernel-upstream
@@ -125,6 +125,7 @@ repo_list:
 - maestro
 - mbedtls
 - mbedtls3x
+- mcu_bootloader
 - mcu-sdk-components
 - mcu-sdk-doc
 - mcu-sdk-examples
@@ -151,5 +152,7 @@ repo_list:
 - tfm
 - tinycbor
 - usb
+- vglite
+- vglite_sdk
 - wifi_nxp
 - wpa_supplicant-rtos
