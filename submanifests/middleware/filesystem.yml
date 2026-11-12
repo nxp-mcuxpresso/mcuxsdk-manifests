@@ -27,7 +27,7 @@ manifest:
       branch_flow: false
       display_name: sdmmc stack
       description: sd, mmc, sdio card stack
-    revision: 46fa23209a6c27560615308af37b4b080c91568d
+    revision: d1ceb81d7c46b04aca3e35f475acb7dbda2073d5
     path: mcuxsdk/middleware/sdmmc
     groups:
     - sdmmc
