@@ -63,7 +63,7 @@ manifest:
       display_name: SOEM
       description: Simple Open EtherCAT Master Library
   - name: freemodbus
-    revision: ed586976f6a601ca22b895615528ba039827df72
+    revision: e3d7c5f63b4dcf330a5c5816e6cc07dbf361ba61
     path: mcuxsdk/middleware/freemodbus
     remote: nxp-real-time-edge-sw
     groups:
