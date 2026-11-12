@@ -47,7 +47,7 @@ manifest:
       display_name: Wireless BLE Controller
       description: wireless ble_controller middleware
     path: mcuxsdk/middleware/wireless/ble_controller
-    revision: 96dc2355fa73216629c22cd4e7dfc693bbe1964d
+    revision: f88a67fef16d9b08f3b48f87e6b7445464ab4529
     groups:
     - ble_controller
     - middleware
