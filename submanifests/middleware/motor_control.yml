@@ -17,7 +17,7 @@ manifest:
       display_name: Motor Control
       description: Motor control examples
     path: mcuxsdk/middleware/motor_control
-    revision: 778b2eee27c79ea53cbbe24734e86ddd6be7a63f
+    revision: 55f3588f6a89f0b99a8cd0e4fe3a110a17c238db
     repo-path: mcux-motor_control
     groups:
     - motor_control
@@ -29,7 +29,7 @@ manifest:
       display_name: rtcesl
       description: NXP Real Time Control Embedded Software Library.
     path: mcuxsdk/middleware/rtcesl
-    revision: c21c38b4a5fccc7491692425eec72705f52c062f
+    revision: 32076d50b1dc66eface9230e6334f1d2366c7cca
     repo-path: rtcesl
     groups:
     - rtcesl
