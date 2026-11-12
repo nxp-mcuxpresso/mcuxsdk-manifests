@@ -22,7 +22,7 @@ manifest:
   - name: core
     path: mcuxsdk/
     repo-path: mcuxsdk-core
-    revision: a6b649b8a90a5afdb7c3ea6c29a73bbd4bd3c771
+    revision: cd013703d288843060b20f62f9df15d4fb75a3e3
     west-commands: scripts/west_commands.yml
     groups:
     - core
@@ -98,7 +98,7 @@ manifest:
       description: Documentation for NXP MCUXpresso SDK, providing comprehensive reference
         materials
   - name: mcuxsdk-tool-data
-    revision: b617f1bf1be2f4fe5ebac295ee8d929f5708bf89
+    revision: 9d762961768bb2b6a7fa0ae670c9dd6d1d62fdfc
     path: mcuxsdk/tool_data
     groups:
     - core
