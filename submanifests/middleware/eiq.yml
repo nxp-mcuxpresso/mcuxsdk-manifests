@@ -32,7 +32,7 @@ manifest:
       description: Software library for running machine learning models on embedded
         devices
     path: mcuxsdk/middleware/eiq/tensorflow-lite
-    revision: a7d1ddfb0841f0d67ae39470b6c6dd985f63d903
+    revision: 61ccb5142eda1056d4feae0e88dcbd7ffef38bd8
     groups:
     - eiq
     - middleware
@@ -45,7 +45,7 @@ manifest:
       display_name: Multimedia Processing Pipelines (MPP)
       description: Library to build vision pipelines
     path: mcuxsdk/middleware/eiq/mpp
-    revision: fd5795377340b2050a88ebda58f09baf470a2376
+    revision: c5f0589bca79787a3e996a70785d6cb1f134351c
     groups:
     - eiq
     - middleware
