@@ -10,7 +10,7 @@ manifest:
     remote: nxp-mcuxpresso
   projects:
   - name: fatfs
-    revision: d45b534ed7900fae757ebeadf56ab176e068e606
+    revision: 9c7b37ec2ef56d40654df5188847052f88e303fc
     path: mcuxsdk/middleware/fatfs
     groups:
     - fatfs
