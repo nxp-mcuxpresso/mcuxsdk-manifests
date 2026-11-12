@@ -16,7 +16,7 @@ manifest:
       branch_flow: false
       display_name: cjson
       description: cjson library
-    revision: 0eea3821bbbbac4071c029f8dfd53aa5267b69c3
+    revision: 8f6560aece9667c2ad6798cafdaf49229b5f2650
     path: mcuxsdk/middleware/cjson
     url: https://github.com/nxp-mcuxpresso/cJSON/
     groups:
