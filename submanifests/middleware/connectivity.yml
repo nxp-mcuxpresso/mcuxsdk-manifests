@@ -18,7 +18,7 @@ manifest:
       branch_flow: false
       display_name: USB stack
       description: Host, Device, OTG
-    revision: 428760d35e7fcdda93f5b52377509161adbf199e
+    revision: f8cf97c98d7424c0c51570322def2c6949c564c1
     path: mcuxsdk/middleware/usb
     repo-path: mcux-sdk-middleware-usb
     groups:
