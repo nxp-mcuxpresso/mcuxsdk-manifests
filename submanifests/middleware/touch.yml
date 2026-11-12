@@ -17,7 +17,7 @@ manifest:
       display_name: Touch
       description: NXP Touch Library
     path: mcuxsdk/middleware/touch
-    revision: dcab2c3e46b2bc6fc0e3374f26b99fcefcba3018
+    revision: 5ea2a42a11415a7d7d53e4de64b22353b52f5db5
     repo-path: mcux-touch
     groups:
     - touch
