@@ -101,14 +101,14 @@ manifest:
   - name: nxp_iot_agent
     userdata:
       owner: bojan.simoneta@nxp.com
-      track_branch: main_mcux
+      track_branch: release/26.12.00-pvw2
       branch_flow: false
       display_name: nxp_iot_agent
       description: nxp_iot_agent
     remote: nxp
     repo-path: el2go-agent
     path: mcuxsdk/middleware/nxp_iot_agent
-    revision: 62ce30a0c9a92616d31603668cade224eb82e7e5
+    revision: 11d5fc8147b1451c825e6509a75f5d0e14db15e6
     groups:
     - nxp_iot_agent
     - security
