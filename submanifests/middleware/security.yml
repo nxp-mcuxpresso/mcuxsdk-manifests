@@ -257,7 +257,7 @@ manifest:
       description: Cryptographic library running on NXP ELE HSE-B Crypto Hardware
         IP
     path: mcuxsdk/components/ele_hseb
-    revision: 48981dc364154c4359c304ce731b0f8094d45ebd
+    revision: 0516c504f223ac50b29ca8a44c76bf831405bfdf
     url: https://github.com/nxp-mcuxpresso/ele_hseb
     groups:
     - security
