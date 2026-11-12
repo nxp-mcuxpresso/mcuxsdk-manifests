@@ -231,7 +231,7 @@ manifest:
       display_name: SGI PKC PQC Addon
       description: PQC addon for SGI PKC lib
     path: mcuxsdk/components/sgi_pkc/pqc
-    revision: d763713e9e38efeaf5cb7196a5e1e00466671180
+    revision: 6c84394b2aff09a960035f861eda4e93c21d6bb2
     url: https://github.com/nxp-mcuxpresso/sgi_pkc_pqc
     groups:
     - security
