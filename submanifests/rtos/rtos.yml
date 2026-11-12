@@ -50,7 +50,7 @@ manifest:
     - freertos
   - name: corepkcs11
     path: mcuxsdk/rtos/freertos/corepkcs11
-    revision: 98f20a3aae25a80127434569b9d2fe2ffd903789
+    revision: 406ba2017ce630d386d4a701823abe659ca9f9ab
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00-pvw2
@@ -75,7 +75,7 @@ manifest:
     - aws_iot
   - name: coremqtt
     path: mcuxsdk/rtos/freertos/coremqtt
-    revision: cdbda6575d6abde6393e001fd67aa6d1e6eca63c
+    revision: f0497985dbeae60e5537be5e080c1e0510de93c6
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00-pvw2
@@ -100,7 +100,7 @@ manifest:
     - aws_iot
   - name: corejson
     path: mcuxsdk/rtos/freertos/corejson
-    revision: 9fe2a951eb0b0390e2d305ed545d9742286d9134
+    revision: b65dd4a691215326b308c98d6fd3f11ac85b3a47
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00-pvw2
@@ -125,7 +125,7 @@ manifest:
     - aws_iot
   - name: corehttp
     path: mcuxsdk/rtos/freertos/corehttp
-    revision: 23f21353ab276fd7b6417cde725d83c1803c4efb
+    revision: 90636730ee07bc33c36892821f744f09fc719e07
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00-pvw2
@@ -150,7 +150,7 @@ manifest:
     - aws_iot
   - name: backoffalgorithm
     path: mcuxsdk/rtos/freertos/backoffalgorithm
-    revision: 1cdcee0df0f298134c098f053a532e47bfb061dc
+    revision: 5c377b141918042e85db272e22f935410bd05785
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00-pvw2
