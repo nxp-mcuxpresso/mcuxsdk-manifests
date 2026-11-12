@@ -148,7 +148,7 @@ manifest:
       display_name: MMCAU
       description: MMCAU
     path: mcuxsdk/middleware/mmcau
-    revision: a58a12d2a5891cbc9b3edc175def8579761bbef4
+    revision: 3961f344dfe1353adbe705eff080620a7cb04752
     url: https://github.com/nxp-mcuxpresso/mcux-mmcau
     groups:
     - mmcau
