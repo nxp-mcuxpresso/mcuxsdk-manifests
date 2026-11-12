@@ -20,6 +20,7 @@ example_list:
 - usb_examples
 - vglite_examples
 - wifi_examples
+- trustzone_examples
 
 # Package tailoring: trim devices/ and drivers/ to only what this board needs.
 # Derived from device Kconfig.chip IP support variants (via MIR board->device mapping).
