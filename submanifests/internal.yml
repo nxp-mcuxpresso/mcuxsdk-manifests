@@ -7,7 +7,7 @@ manifest:
   projects:
   - name: mcu-sdk-test
     path: mcuxsdk/test
-    revision: bfd9a83de297c0756eb0777526eeb670721945ef
+    revision: d143dfd265eaef391a7d377e39ae5379766aed42
     groups:
     - bifrost
     userdata:
@@ -24,7 +24,7 @@ manifest:
       branch_flow: false
   - name: mcu-sdk-ecosystem
     path: mcuxsdk/ecosystem
-    revision: 164468941185fc03bf3d0a04473d1d05af22a5c8
+    revision: e595a598773a8ad5bbb276fc3752b8715a714b85
     west-commands: scripts/west_commands.yml
     groups:
     - bifrost
