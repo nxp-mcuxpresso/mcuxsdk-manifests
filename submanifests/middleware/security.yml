@@ -62,7 +62,7 @@ manifest:
       display_name: Edgelock Firmware
       description: Edgelock Firmware
     path: mcuxsdk/firmware/edgelock
-    revision: beed265fd33ae34abacb636b2b11360a5ded032b
+    revision: 495a3ad7e46d18965d9e9c1d79b9397bec8e5bdc
     repo-path: mcux-edgelock
     groups:
     - edgelock
