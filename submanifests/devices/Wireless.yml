@@ -10,7 +10,7 @@ manifest:
     remote: nxp-mcuxpresso
   projects:
   - name: mcux-devices-wireless
-    revision: ae4f249025537f7821efb84e6649bca89f0feca6
+    revision: 03a5d56ac86da635fee43d414bbbd1ba1c8a68c4
     path: mcuxsdk/devices/Wireless
     groups:
     - core
