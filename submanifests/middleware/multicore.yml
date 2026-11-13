@@ -10,7 +10,7 @@ manifest:
     remote: nxp-mcuxpresso
   projects:
   - name: mcux-sdk-middleware-multicore
-    revision: 739a25c4b50d1694de7d2e07b9bc92529abbb837
+    revision: d7f27939ff15a9e09023a26b6d62f9e845799241
     path: mcuxsdk/middleware/multicore
     url: https://github.com/nxp-mcuxpresso/mcuxsdk-middleware-multicore
     groups:
