@@ -77,7 +77,7 @@ manifest:
       display_name: mbedtls
       description: mbedtls SSL/TLS library
     path: mcuxsdk/middleware/mbedtls
-    revision: d61031a9162b4f8879358ca842cc455a809493f5
+    revision: e579dea24baf7c8b33b28780404d8ae71b9fc747
     groups:
     - mbedtls
     - security
