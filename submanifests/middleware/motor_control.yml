@@ -29,7 +29,7 @@ manifest:
       display_name: rtcesl
       description: NXP Real Time Control Embedded Software Library.
     path: mcuxsdk/middleware/rtcesl
-    revision: 32076d50b1dc66eface9230e6334f1d2366c7cca
+    revision: e4567e3e9585dea6f69ad5e49436147932d48520
     repo-path: rtcesl
     groups:
     - rtcesl
