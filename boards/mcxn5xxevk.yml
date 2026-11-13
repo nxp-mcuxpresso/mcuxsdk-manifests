@@ -125,6 +125,7 @@ repo_list:
 - lvgl
 - audio-voice-components
 - els_pkc
+- els_pkc_pqc
 - mbedtls
 - mbedtls3x
 - nxp_iot_agent

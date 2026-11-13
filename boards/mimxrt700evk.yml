@@ -121,6 +121,7 @@ repo_list:
 - libjpeg
 - openvg
 - els_pkc
+- els_pkc_pqc
 - mbedtls
 - mbedtls3x
 - tf-psa-crypto

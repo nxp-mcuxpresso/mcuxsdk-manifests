@@ -24,8 +24,21 @@ manifest:
       description: Cryptographic library running on NXP ELS and PKC Crypto Hardware
         IP
     path: mcuxsdk/components/els_pkc
-    revision: d1a87483b9f96316306495adefa17b78d0da2fc8
+    revision: 1892f91af7222d51b0a59d93a8a94a9dd66a29c6
     url: https://github.com/NXP/els_pkc
+    groups:
+    - security
+    - els_pkc
+  - name: els_pkc_pqc
+    userdata:
+      owner: vit.chmelar@nxp.com
+      track_branch: main
+      branch_flow: false
+      display_name: ELS PKC PQC Addon
+      description: PQC addon for ELS PKC lib
+    path: mcuxsdk/components/els_pkc/pqc
+    revision: 283977a2457da0faaee020bd5f48a472c54bf39a
+    url: https://github.com/nxp-mcuxpresso/els_pkc_pqc
     groups:
     - security
     - els_pkc

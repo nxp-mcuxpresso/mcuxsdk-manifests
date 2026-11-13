@@ -44,6 +44,7 @@ drivers_filter:
 repo_list:
   - mcu-sdk-components
   - els_pkc
+  - els_pkc_pqc
   - psa_crypto_driver
   - secure_storage
   - fw_bin
