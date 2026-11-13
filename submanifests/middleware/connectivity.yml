@@ -100,7 +100,7 @@ manifest:
       description: mstp/rstp protocol stack
   - name: lldpd
     repo-path: lldpd
-    revision: 84a8ecf0542095469077e17f3ecb976d9db88f74
+    revision: 2ce36907229b882ccc18eae35a9e18b9fb47cb5a
     path: mcuxsdk/middleware/lldpd
     groups:
     - middleware
