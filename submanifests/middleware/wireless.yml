@@ -129,7 +129,7 @@ manifest:
       display_name: NXP Wi-Fi
       description: NXP Wi-Fi
     path: mcuxsdk/middleware/wifi_nxp
-    revision: a9b334f0de05b1efa4f88789e3e565c8c31f6002
+    revision: 488115ce995af6caa15407e6502ed83e1055f1c5
     url: https://github.com/NXP/wifi_nxp
     groups:
     - wifi_nxp
@@ -141,7 +141,7 @@ manifest:
       display_name: RW61X Firmware Binary
       description: WIFI, BLE and 15.4 Firmware Binaries.
     path: mcuxsdk/components/conn_fwloader/fw_bin
-    revision: c3f906f3beba399792f1b40d3a9ac675b272ec6e
+    revision: 1787930c45e061a5dd2681106f4117c4f07516f0
     url: https://github.com/NXP/wifi_nb_fw
     groups:
     - fw_bin
@@ -167,7 +167,7 @@ manifest:
       display_name: wpa_supplicant-rtos
       description: wpa_supplicant-rtos
     path: mcuxsdk/middleware/wireless/wpa_supplicant-rtos
-    revision: f7b62f7bb6e4faf116fb3c2311600affaf226c5b
+    revision: 89409e4e996ef2e9c4233f9f82da376c6bec9403
     groups:
     - wpa_supplicant-rtos
     - wifi_nxp
@@ -179,6 +179,6 @@ manifest:
       display_name: coex
       description: coex examples for NXP RW612 SoC
     path: mcuxsdk/middleware/wireless/coex
-    revision: dd4b3f2267dd103079b86d2db516dbdf3e5385e8
+    revision: bc9e2136d7ad10f6457e7ad020ac1e1a22bca26e
     groups:
     - coex
