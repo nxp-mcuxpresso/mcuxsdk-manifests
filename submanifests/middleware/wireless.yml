@@ -129,7 +129,7 @@ manifest:
       display_name: NXP Wi-Fi
       description: NXP Wi-Fi
     path: mcuxsdk/middleware/wifi_nxp
-    revision: 2a23374cb517e0475b8b78199132d2b9dc656304
+    revision: a5bad9cfaf82e2f91e369fe4c1cbf34b34490e02
     url: https://github.com/NXP/wifi_nxp
     groups:
     - wifi_nxp
@@ -167,7 +167,7 @@ manifest:
       display_name: wpa_supplicant-rtos
       description: wpa_supplicant-rtos
     path: mcuxsdk/middleware/wireless/wpa_supplicant-rtos
-    revision: 1cb4cfd6ccbdc912514f210fc69cded6a7af766e
+    revision: 6d4fce61e8440679f580537d84b758bce5072472
     groups:
     - wpa_supplicant-rtos
     - wifi_nxp
