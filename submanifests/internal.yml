@@ -24,7 +24,7 @@ manifest:
       branch_flow: false
   - name: mcu-sdk-ecosystem
     path: mcuxsdk/ecosystem
-    revision: 8eb33faa428838c3f402fe2725141b6111e1eb80
+    revision: d9fe73af523bcc875b2b48a3d1386542b2e0f633
     west-commands: scripts/west_commands.yml
     groups:
     - bifrost
