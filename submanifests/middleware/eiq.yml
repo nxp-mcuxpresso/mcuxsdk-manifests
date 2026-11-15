@@ -60,7 +60,7 @@ manifest:
       description: Software library for running machine learning models on embedded
         devices
     path: mcuxsdk/middleware/eiq/executorch
-    revision: c97219bde8daf149d3ae0cbdab1828259c8892f3
+    revision: 8815710ea975a30d6278c629162f87695793ec73
     groups:
     - eiq
     - middleware
