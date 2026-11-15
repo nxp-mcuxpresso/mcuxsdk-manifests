@@ -11,7 +11,7 @@ manifest:
   projects:
   - name: freertos-kernel
     path: mcuxsdk/rtos/freertos/freertos-kernel
-    revision: 5fdaa0faa501d9f3c530f717cc4494228f50a905
+    revision: 810db6ac7d902be8258e1180c83952f2b07fd1f7
     groups:
     - freertos
     - rtos
@@ -44,7 +44,7 @@ manifest:
       display_name: FreeRTOS Drivers
       description: FreeRTOS peripheral drivers for MCUXpresso SDK
     path: mcuxsdk/rtos/freertos/freertos-drivers
-    revision: 6740f21eef394523140c396a38e732f6e5b1b17c
+    revision: e1e6e19fef430ea9c9bcbf77e7dd27b25cdb20c6
     groups:
     - rtos
     - freertos
@@ -177,7 +177,7 @@ manifest:
     - aws_iot
   - name: freertos-plus-tcp
     path: mcuxsdk/rtos/freertos/freertos-plus-tcp
-    revision: 60186a67da9427603b3b86b1a24881af949d2fdf
+    revision: 5f220f813c4669c1909a9af3af13e63269726221
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00-pvw2
