@@ -141,7 +141,7 @@ manifest:
       display_name: RW61X Firmware Binary
       description: WIFI, BLE and 15.4 Firmware Binaries.
     path: mcuxsdk/components/conn_fwloader/fw_bin
-    revision: 1787930c45e061a5dd2681106f4117c4f07516f0
+    revision: 3dfb2427ebcb04b80c288303cc5b30db19009081
     url: https://github.com/NXP/wifi_nb_fw
     groups:
     - fw_bin
