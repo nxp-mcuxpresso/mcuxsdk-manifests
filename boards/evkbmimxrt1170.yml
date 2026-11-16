@@ -162,7 +162,6 @@ repo_list:
 - vglite_sdk
 - wifi_nxp
 - wpa_supplicant-rtos
-- els_pkc
 - mcux-sdk-middleware-connectivity-framework
 - qcbor
 - secure_storage

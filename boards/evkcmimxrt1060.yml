@@ -137,7 +137,6 @@ repo_list:
 - usb
 - wifi_nxp
 - wpa_supplicant-rtos
-- els_pkc
 - mmcau
 - qcbor
 - secure_storage

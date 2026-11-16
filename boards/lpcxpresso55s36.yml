@@ -91,9 +91,11 @@ repo_list:
 - littlefs
 - metering
 - freemaster
+- mcux-sdk-middleware-multicore
 - erpc
 - lvgl
 - els_pkc
+- els_pkc_pqc
 - mbedtls
 - mbedtls3x
 - tf-psa-crypto

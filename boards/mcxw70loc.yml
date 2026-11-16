@@ -66,6 +66,7 @@ repo_list:
   - mcux-devices-mcx
   - littlefs
   - bluetooth
+  - mcux-sdk-middleware-multicore
   - erpc
   - mbedtls
   - mbedtls3x

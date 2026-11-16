@@ -57,8 +57,6 @@ repo_list:
   - corehttp-upstream
   - coremqtt
   - coremqtt-upstream
-  - coremqtt-agent
-  - coremqtt-agent-upstream
   - corepkcs11
   - corepkcs11-upstream
   - backoffalgorithm
@@ -76,10 +74,6 @@ repo_list:
   - freemaster
   - tinycbor
   - pkcs11
-  - aws_iot_device-defender
-  - aws_iot_device-shadow
-  - aws_iot_jobs
-  - aws_iot_ota
   - aws_iot_llhttp
   - fatfs
   - mcuboot_opensource

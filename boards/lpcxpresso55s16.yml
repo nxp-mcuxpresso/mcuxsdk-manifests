@@ -104,6 +104,7 @@ repo_list:
 - corehttp
 - corehttp-upstream
 - emwin
+- mcux-sdk-middleware-multicore
 - erpc
 - lwip
 - mcux-sdk-middleware-sdmmc

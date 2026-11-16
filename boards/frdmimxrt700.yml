@@ -123,9 +123,7 @@ repo_list:
 - els_pkc
 - els_pkc_pqc
 - mbedtls3x
-- tfm
 - psa_crypto_driver
-- psa-arch-tests
 - wifi_nxp
 - wpa_supplicant-rtos
 - freertos-kernel

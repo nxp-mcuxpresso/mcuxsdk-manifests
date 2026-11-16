@@ -72,7 +72,6 @@ repo_list:
 - wpa_supplicant-rtos
 - corehttp
 - corehttp-upstream
-- els_pkc
 - erpc
 - mcux-mcmgr
 - mcux-sdk-middleware-connectivity-framework

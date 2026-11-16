@@ -92,7 +92,6 @@ repo_list:
   - mcuboot_opensource
   - sgi_pkc
   - sgi_pkc_pqc
-  - els_pkc
   - tfm
   - psa-arch-tests
   - tf-m-tests
