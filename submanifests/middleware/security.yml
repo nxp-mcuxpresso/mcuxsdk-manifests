@@ -121,7 +121,7 @@ manifest:
     remote: nxp
     repo-path: el2go-agent
     path: mcuxsdk/middleware/nxp_iot_agent
-    revision: e19e4ba60d17ae861dbb3bc9da4eaf57edf0519c
+    revision: 661d48190c875c705944361900e384341c20f5db
     groups:
     - nxp_iot_agent
     - security
@@ -136,7 +136,7 @@ manifest:
     path: mcuxsdk/middleware/tfm/tf-m
     remote: nxp
     repo-path: nxp_tf-m
-    revision: 5b80758c5643504729db47e2d23d323980c46ec0
+    revision: 25d245799d04b40106ab34ac6ba6a98defd335d9
     groups:
     - tfm
   - name: psa_crypto_driver
