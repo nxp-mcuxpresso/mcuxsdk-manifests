@@ -17,7 +17,7 @@ manifest:
       display_name: Wireless Connectivity Framework
       description: Abstraction and Integration Layer for the connectivity Stacks,
         MAC and Link Layers
-    revision: a7e2efd37bf5ad9a3b8b8b061c4c53e670938ed3
+    revision: 58fa961124367167c0a63a3d22a9068092f189de
     path: mcuxsdk/middleware/wireless/framework
     groups:
     - connectivity-framework
@@ -47,7 +47,7 @@ manifest:
       display_name: Wireless BLE Controller
       description: wireless ble_controller middleware
     path: mcuxsdk/middleware/wireless/ble_controller
-    revision: 5a940160ee4f15be354e98af2fefe4e0d93ecee0
+    revision: e976d495760127b1c1daaaf33cd85c49b5356def
     groups:
     - ble_controller
     - middleware
@@ -61,7 +61,7 @@ manifest:
       display_name: Wireless BLE stack
       description: BLE
     path: mcuxsdk/middleware/wireless/bluetooth
-    revision: e2edbf0144e028ef96518a9ba3ad6a159a5f71bf
+    revision: f446b7535721e1b4d015cac3c6b625e4c974272d
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-bluetooth-host
     groups:
     - bluetooth
@@ -76,7 +76,7 @@ manifest:
       display_name: Wireless XCVR Driver
       description: Transceiver Driver for 2.4GHz narrowband radios
     path: mcuxsdk/middleware/wireless/XCVR
-    revision: b235479e3d68a8887dc987089451895660cf3a92
+    revision: 5ff66214066867a9c69fd423b1a9883311468b69
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-xcvr
     groups:
     - XCVR
@@ -102,7 +102,7 @@ manifest:
       display_name: IEEE 802.15.4 MACPHY Software
       description: Software implementation for the IEEE 802.15.4 MACPHY
     path: mcuxsdk/middleware/wireless/ieee-802.15.4
-    revision: 9104b2a5f17b80c28571eae94bb832bfc07c8d42
+    revision: ab07263ee099830c3ca76f48e96b76a8ca9de651
     repo-path: mcux-sdk-middleware-ieee_802.15.4
     groups:
     - ieee-802.15.4
@@ -129,7 +129,7 @@ manifest:
       display_name: NXP Wi-Fi
       description: NXP Wi-Fi
     path: mcuxsdk/middleware/wifi_nxp
-    revision: 83a200bfa508da9f235392e5f9ea354b839260af
+    revision: a5bad9cfaf82e2f91e369fe4c1cbf34b34490e02
     url: https://github.com/NXP/wifi_nxp
     groups:
     - wifi_nxp
