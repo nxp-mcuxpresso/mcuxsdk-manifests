@@ -13,6 +13,7 @@ manifest:
   - -bifrost
   - -ble_cs_algo_private
   - -bluetooth_private
+  - -ble-controller-int
   - -fw_v19_nb
   - -ble_cs_algo-restricted_private
   - -ble_cs_algo_restricted_private

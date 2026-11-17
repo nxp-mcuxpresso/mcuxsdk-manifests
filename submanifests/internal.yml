@@ -111,6 +111,7 @@ manifest:
     revision: 25385432ed421067eecb3ed5fad274ed0bf178c0
     groups:
     - bifrost
+    - ble-controller-int
     userdata:
       owner: nicolas.collonville@nxp.com
       track_branch: develop/main
