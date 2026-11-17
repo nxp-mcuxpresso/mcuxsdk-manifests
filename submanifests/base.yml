@@ -59,7 +59,7 @@ manifest:
       description: System View Description (SVD) files for NXP MCU devices, providing
         detailed peripheral register definitions
   - name: mcu-sdk-examples
-    revision: e23fbc2ad13cbeaa63981f47901c7b2b902c66c5
+    revision: 6b074a0c542818ceefe8cda5faca450bf4c33553
     repo-path: mcuxsdk-examples
     path: mcuxsdk/examples
     groups:
