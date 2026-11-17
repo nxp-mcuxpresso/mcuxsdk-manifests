@@ -17,7 +17,7 @@ manifest:
       display_name: Wireless Connectivity Framework
       description: Abstraction and Integration Layer for the connectivity Stacks,
         MAC and Link Layers
-    revision: 58fa961124367167c0a63a3d22a9068092f189de
+    revision: a7e2efd37bf5ad9a3b8b8b061c4c53e670938ed3
     path: mcuxsdk/middleware/wireless/framework
     groups:
     - connectivity-framework
@@ -47,7 +47,7 @@ manifest:
       display_name: Wireless BLE Controller
       description: wireless ble_controller middleware
     path: mcuxsdk/middleware/wireless/ble_controller
-    revision: 8da0a9c021c3adec640b9ad129edb5d75c80e94c
+    revision: 5a940160ee4f15be354e98af2fefe4e0d93ecee0
     groups:
     - ble_controller
     - middleware
@@ -61,7 +61,7 @@ manifest:
       display_name: Wireless BLE stack
       description: BLE
     path: mcuxsdk/middleware/wireless/bluetooth
-    revision: 52795481497e7cce88dc6bf0b02f050b4fad3319
+    revision: e2edbf0144e028ef96518a9ba3ad6a159a5f71bf
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-bluetooth-host
     groups:
     - bluetooth
