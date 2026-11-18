@@ -91,6 +91,7 @@ drivers_filter:
   - xbar_1
 
 repo_list:
+- secure_storage
 - CMSIS
 - aws_iot_llhttp
 - core
