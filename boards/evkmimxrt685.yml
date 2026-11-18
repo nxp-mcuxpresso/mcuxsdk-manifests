@@ -107,6 +107,7 @@ repo_list:
 - psa-arch-tests
 - tf-m-tests
 - qcbor
+- mcux-sdk-middleware-connectivity-framework
 - ethermind
 - wifi_nxp
 - wpa_supplicant-rtos
@@ -122,5 +123,6 @@ repo_list:
 - corehttp-upstream
 - backoffalgorithm
 - backoffalgorithm-upstream
+- framework-int
 - emwin
 - edgefast_open
