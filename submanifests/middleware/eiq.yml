@@ -45,7 +45,7 @@ manifest:
       display_name: Multimedia Processing Pipelines (MPP)
       description: Library to build vision pipelines
     path: mcuxsdk/middleware/eiq/mpp
-    revision: 16db29269689d6797794cea87a99ce9e81a97ae9
+    revision: a78619467d06b76630c0f09353748536263dde49
     groups:
     - eiq
     - middleware
