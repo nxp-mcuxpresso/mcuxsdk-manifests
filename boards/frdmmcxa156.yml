@@ -78,6 +78,8 @@ repo_list:
 - canopennode
 - fatfs
 - littlefs
+- motor_control
+- rtcesl
 - freemaster
 - lvgl
 - safety_iec60730b

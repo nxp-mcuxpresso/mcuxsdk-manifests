@@ -70,6 +70,8 @@ repo_list:
 - mcu-sdk-examples
 - mcux-devices-mcx
 - littlefs
+- motor_control
+- rtcesl
 - freemaster
 - freertos-kernel
 - freertos-kernel-upstream

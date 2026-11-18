@@ -68,6 +68,8 @@ repo_list:
 - mcux-devices-mcx
 - mcuboot_opensource
 - usb
+- motor_control
+- rtcesl
 - freemaster
 - freertos-kernel
 - freertos-kernel-upstream

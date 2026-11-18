@@ -76,6 +76,8 @@ repo_list:
 - mcuboot_opensource
 - fatfs
 - littlefs
+- motor_control
+- rtcesl
 - freemaster
 - safety_iec60730b
 - mbedtls3x
