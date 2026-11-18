@@ -37,7 +37,7 @@ manifest:
       display_name: ELS PKC PQC Addon
       description: PQC addon for ELS PKC lib
     path: mcuxsdk/components/els_pkc/pqc
-    revision: 283977a2457da0faaee020bd5f48a472c54bf39a
+    revision: 79176a5d7d0c60e69f934bcf3e4738af97ea3df8
     url: https://github.com/nxp-mcuxpresso/els_pkc_pqc
     groups:
     - security
