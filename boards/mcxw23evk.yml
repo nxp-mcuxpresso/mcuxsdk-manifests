@@ -54,6 +54,7 @@ repo_list:
   - mbedtls
   - mbedtls3x
   - tf-m-tests
+  - tf-psa-crypto
   - qcbor
   - psa-arch-tests
   - psa_crypto_driver

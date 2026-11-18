@@ -83,10 +83,12 @@ repo_list:
 - safety_iec60730b
 - freertos-kernel
 - freertos-kernel-upstream
+- mbedtls
 - mbedtls3x
 - tfm
 - psa-arch-tests
 - tf-m-tests
+- tf-psa-crypto
 - qcbor
 - corehttp
 - corehttp-upstream
