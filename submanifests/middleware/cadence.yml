@@ -19,7 +19,7 @@ manifest:
       description: DSP Audio Streamer Framework based on Xtensa Audio Framework from
         Cadence Design Systems for Xtensa DSP Audio Engines.
     path: mcuxsdk/middleware/cadence/multicore-xaf
-    revision: ff1756fa2bb0fe9c49734de1c3d3e37a9ad47700
+    revision: 429769114d709fd92580ed20999affed8a94d8f6
     groups:
     - bifrost
   - name: dsp-codecs
@@ -43,7 +43,7 @@ manifest:
       description: Digital Signal Processing for Xtensa HiFi1, HiFi4, FusionF1 Audio
         Engines
     path: mcuxsdk/middleware/cadence/naturedsp
-    revision: 65ccdc0167e802dad626c9f675ddaadf81a1e6e9
+    revision: ca03b26522c381604f07cf3ce58390e9cfdfaa57
     groups:
     - bifrost
   - name: nnlib

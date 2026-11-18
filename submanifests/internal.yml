@@ -86,7 +86,7 @@ manifest:
       branch_flow: false
   - name: hciot-threadx
     path: mcuxsdk/examples/wireless_examples/reference_design/health_care_iot_threadx
-    revision: a16ced08b2efbfd149710032edddbe83aa8fbc50
+    revision: 0436a37406d9c0970df6ca0b3e9b94c66533c5d0
     groups:
     - bifrost
     userdata:
@@ -137,7 +137,7 @@ manifest:
       branch_flow: false
   - name: mcu-sdk-examples-int
     path: mcuxsdk/examples_int
-    revision: 9498b3147eb3c382a9ef3aa54769e475a8b9a84f
+    revision: 92c1d444b51e75c7480ef2a71c8a71e510fba017
     groups:
     - bifrost
     userdata:
