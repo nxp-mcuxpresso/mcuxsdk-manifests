@@ -22,7 +22,7 @@ manifest:
   - name: core
     path: mcuxsdk/
     repo-path: mcuxsdk-core
-    revision: ce2e0419274cb3c10ff3fe95224d72abbadaf19f
+    revision: c0e88bf76a703a9bc9d8e01c30be67a54a4e4b69
     west-commands: scripts/west_commands.yml
     groups:
     - core
@@ -86,7 +86,7 @@ manifest:
       description: NXP MCU SDK components and board-specific peripheral driver libraries
   - name: mcu-sdk-doc
     repo-path: mcuxsdk-doc
-    revision: 8f5fcd50f7c4d2cbb3853425279cd47a0557a498
+    revision: c5d8c28611359c3f028c36425802e1e391ab65bd
     path: mcuxsdk/docs
     west-commands: scripts/west_commands.yml
     groups:
