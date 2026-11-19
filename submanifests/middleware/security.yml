@@ -256,7 +256,7 @@ manifest:
       track_branch: mcux_tf_psa_crypto_v1.2.0
       branch_flow: false
     path: mcuxsdk/middleware/mbedtls/tf-psa-crypto
-    revision: 84bc4ff329bb70d7e4a2eae8b12d33fb2b8bf5bd
+    revision: 5262bc87e792f7764bd05d8d33914b63f4f26269
     remote: nxp-mcuxpresso
     groups:
     - psa_crypto_driver
