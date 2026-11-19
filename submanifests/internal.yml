@@ -77,7 +77,7 @@ manifest:
       branch_flow: false
   - name: framework-int
     path: mcuxsdk/middleware/wireless/framework_private
-    revision: adfc9b9704c431b41115be61a8e266137b87ff19
+    revision: c41469a1bd63d97d1e9011e03a9c441d93b834aa
     groups:
     - bifrost
     userdata:
@@ -118,12 +118,12 @@ manifest:
       branch_flow: false
   - name: fw_v19_nb
     path: mcuxsdk/middleware/wireless/fw_v19_nb
-    revision: 300790bb9e9a8da9c8f71db61a2d50c301080929
+    revision: d4fee354ca39b29f6fa7ba65253b2fbaefc3dbe0
     groups:
     - bifrost
     - fw_v19_nb
     userdata:
-      track_branch: master
+      track_branch: release/26.12.00
       branch_flow: false
   - name: ble-controller-snps-int
     path: mcuxsdk/middleware/wireless/snps_ll_private
@@ -167,10 +167,10 @@ manifest:
   - name: ieee-802.15.4_private
     userdata:
       owner: george.stefan@nxp.com
-      track_branch: main
+      track_branch: release/26.12.00
       branch_flow: false
     path: mcuxsdk/middleware/wireless/ieee-802.15.4_private
-    revision: 4a8a3333ce8cef3dcec7a6174926388744e0b5e3
+    revision: b7dc5ada0fd3deecf6a0842ea32499ca1c5d448e
     repo-path: mcux-sdk-middleware-ieee_802.15.4-int
     groups:
     - bifrost
@@ -205,10 +205,10 @@ manifest:
   - name: bluetooth_private
     userdata:
       owner: mihai-octavian.urzica@nxp.com
-      track_branch: develop/main
+      track_branch: release/26.12.00
       branch_flow: false
     path: mcuxsdk/middleware/wireless/bluetooth_private
-    revision: f4985cf67470ebe164830dc3cfc4d67d6857c376
+    revision: 3458b0dcfe51978ea4babc63d243ebdf0cb7a181
     repo-path: mcux-sdk-middleware-bluetooth-int
     groups:
     - bifrost
@@ -216,7 +216,7 @@ manifest:
   - name: ble_cs_algo_private
     userdata:
       owner: mihai-octavian.urzica@nxp.com
-      track_branch: master
+      track_branch: release/26.12.00
       branch_flow: false
     path: mcuxsdk/middleware/wireless/ble_cs_algo_private
     revision: 0a700e74d73fa6dba99c26d550838cf7109257d7
@@ -238,7 +238,7 @@ manifest:
   - name: ble_cs_algo_restricted_private
     userdata:
       owner: mihai-octavian.urzica@nxp.com
-      track_branch: main
+      track_branch: release/26.12.00
       branch_flow: false
     path: mcuxsdk/middleware/wireless/ble_cs_algo_restricted_private
     revision: ff941854a6a82f16010dfbfd0eccf77f2a6e2ab8

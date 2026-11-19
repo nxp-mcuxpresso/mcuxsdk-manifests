@@ -42,12 +42,12 @@ manifest:
     repo-path: mcuxsdk-middleware-bluetooth-controller
     userdata:
       owner: damien.lefebvre@nxp.com
-      track_branch: develop/main
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: Wireless BLE Controller
       description: wireless ble_controller middleware
     path: mcuxsdk/middleware/wireless/ble_controller
-    revision: d668df107230f332b89f90a24566c04a308f18ac
+    revision: 977d2fea21e5886476774935d2bb740c40f9e076
     groups:
     - ble_controller
     - middleware
@@ -56,12 +56,12 @@ manifest:
   - name: bluetooth
     userdata:
       owner: mihai-octavian.urzica@nxp.com
-      track_branch: develop/main
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: Wireless BLE stack
       description: BLE
     path: mcuxsdk/middleware/wireless/bluetooth
-    revision: c30b30aeb35a04aef5c04311133bd1db2c398e73
+    revision: a05b5e035c999ab286013fd4f8364632519f0f4d
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-bluetooth-host
     groups:
     - bluetooth
@@ -71,12 +71,12 @@ manifest:
   - name: XCVR
     userdata:
       owner: john.vandermeer@nxp.com
-      track_branch: main
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: Wireless XCVR Driver
       description: Transceiver Driver for 2.4GHz narrowband radios
     path: mcuxsdk/middleware/wireless/XCVR
-    revision: 50f227418e1c37c5f991829e8d718a94a6f37764
+    revision: b0c66213ee0c4368e5ab38d7c076eec69c6ffe7b
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-xcvr
     groups:
     - XCVR
@@ -97,12 +97,12 @@ manifest:
   - name: ieee-802.15.4
     userdata:
       owner: george.stefan@nxp.com
-      track_branch: public_main
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: IEEE 802.15.4 MACPHY Software
       description: Software implementation for the IEEE 802.15.4 MACPHY
     path: mcuxsdk/middleware/wireless/ieee-802.15.4
-    revision: b0d9b327809cacd824e08ba7f3c469bd25320b31
+    revision: 0156f1bc260d8a8a52b5f9ae1bf1a1a06d1e0190
     repo-path: mcux-sdk-middleware-ieee_802.15.4
     groups:
     - ieee-802.15.4
