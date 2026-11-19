@@ -12,12 +12,12 @@ manifest:
   - name: mcux-sdk-middleware-connectivity-framework
     userdata:
       owner: nicolas.collonville@nxp.com
-      track_branch: main
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: Wireless Connectivity Framework
       description: Abstraction and Integration Layer for the connectivity Stacks,
         MAC and Link Layers
-    revision: 1f09ea9452126b0521db8b55986ea877db8b3f94
+    revision: 5d2d768862d0edc7088937034f656744d0744282
     path: mcuxsdk/middleware/wireless/framework
     groups:
     - connectivity-framework
