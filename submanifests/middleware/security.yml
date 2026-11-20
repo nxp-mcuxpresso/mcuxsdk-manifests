@@ -128,7 +128,7 @@ manifest:
   - name: tfm
     userdata:
       owner: waqar.tahir@nxp.com
-      track_branch: mcux_main
+      track_branch: release/26.12.00
       branch_flow: false
       has_examples: true
       display_name: TFM
