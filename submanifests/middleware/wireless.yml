@@ -179,6 +179,6 @@ manifest:
       display_name: coex
       description: coex examples for NXP RW612 SoC
     path: mcuxsdk/middleware/wireless/coex
-    revision: 3ab94229c8725c940be404dfbafbd09a95d69d36
+    revision: 60bfe95cc862bccd1e09de6f67759264b91e2791
     groups:
     - coex
