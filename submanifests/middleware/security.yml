@@ -189,7 +189,7 @@ manifest:
       display_name: TFM QCBOR
       description: Trusted Firmware-M QCBOR library
     path: mcuxsdk/middleware/tfm/qcbor
-    revision: 2b49c63d1406cfac55c4db86b0cd73106d19a917
+    revision: 751d36583a9ce1a640900c57e13c9b6b8f3a2ba2
     remote: qcbor_upstream
     repo-path: QCBOR
     groups:
