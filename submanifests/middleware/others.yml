@@ -27,7 +27,7 @@ manifest:
       track_branch: release/26.12.00-pvw2
       display_name: memfault-firmware-sdk
       description: Memfault SDK for embedded systems
-    revision: 3ab81e07b1c590d10f5a0a87f097415d41feee32
+    revision: f1a88a848b4f0a634375ab488d2d1f2a52085bfa
     path: mcuxsdk/components/debug/memfault/memfault-firmware-sdk
     url: https://github.com/memfault/memfault-firmware-sdk
     groups:
