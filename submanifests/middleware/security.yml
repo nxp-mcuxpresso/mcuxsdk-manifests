@@ -217,7 +217,7 @@ manifest:
       description: secure storage library
     path: mcuxsdk/middleware/secure_storage
     remote: nxp-mcuxpresso
-    revision: b87397610612a2943fdb8177937187d776f83bb9
+    revision: 0e101c9e96c4528bbbb1ced3454aba0cd7829348
     repo-path: secure_storage
     groups:
     - secure_storage
