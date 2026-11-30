@@ -11,7 +11,7 @@ manifest:
   projects:
   - name: mcuboot_opensource
     repo-path: mcuboot
-    revision: 6f4848fe39605cddcb359b260cb903b9dcdbb2ed
+    revision: 172bd6f341aab40fa457636f58584a26a693706b
     path: mcuxsdk/middleware/mcuboot_opensource
     userdata:
       owner: petr.buchta@nxp.com
