@@ -19,7 +19,7 @@ manifest:
       description: DSP Audio Streamer Framework based on Xtensa Audio Framework from
         Cadence Design Systems for Xtensa DSP Audio Engines.
     path: mcuxsdk/middleware/cadence/multicore-xaf
-    revision: 429769114d709fd92580ed20999affed8a94d8f6
+    revision: 92a9a74c6d1e7694e2c8e282cbc15aa3525b83c1
     groups:
     - bifrost
   - name: dsp-codecs
@@ -30,7 +30,7 @@ manifest:
       display_name: Codecs for Cadence DSP platforms
       description: DSP Audio codecs for HiFi1, HiFi4, FusionF1 cores
     path: mcuxsdk/middleware/cadence/codecs
-    revision: d4e162392066a3106b5318759e6fa5033cebc263
+    revision: 3a01d733560e222fd307dc8b1d109e41ded935df
     groups:
     - bifrost
   - name: naturedsp
@@ -43,7 +43,7 @@ manifest:
       description: Digital Signal Processing for Xtensa HiFi1, HiFi4, FusionF1 Audio
         Engines
     path: mcuxsdk/middleware/cadence/naturedsp
-    revision: ca03b26522c381604f07cf3ce58390e9cfdfaa57
+    revision: 81c17ab9ea18d86d97e7eb03cc104e777ad21f9e
     groups:
     - bifrost
   - name: nnlib
@@ -55,6 +55,6 @@ manifest:
       description: DSP Neural Networks Framework based on Xtensa Neural Networks Library
         from Cadence Design Systems for Xtensa HiFi Audio Engines.
     path: mcuxsdk/middleware/cadence/nnlib
-    revision: 9b6b8156bcdb1afa31c90956698e94b4f30f9452
+    revision: e22b50fe3488d403553e60e3b975def79b605879
     groups:
     - bifrost

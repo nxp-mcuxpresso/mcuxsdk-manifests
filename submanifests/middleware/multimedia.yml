@@ -106,7 +106,7 @@ manifest:
       display_name: vit
       description: Voice intelligent technology library
     path: mcuxsdk/middleware/audio_voice/components/vit
-    revision: e5e0bc9b1db838c6e06910b2f05f66a77fdbd5ae
+    revision: a6c3caf60dd798ce1237a8eed7c68fc948b3f27a
     groups:
     - vit
     - audio_voice
