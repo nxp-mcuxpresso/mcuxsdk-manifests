@@ -121,7 +121,7 @@ manifest:
     remote: nxp
     repo-path: el2go-agent
     path: mcuxsdk/middleware/nxp_iot_agent
-    revision: 49ec2839791ae869bb00090b12f4ca24ca5e4f3b
+    revision: 5fa921932994a2b788e9b251f4751dc035c6793c
     groups:
     - nxp_iot_agent
     - security
