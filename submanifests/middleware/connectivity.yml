@@ -50,7 +50,7 @@ manifest:
     - lin_stack
     - middleware
   - name: soem
-    revision: 4c01f988a22f9e865524f28d4c29c02d3397f29f
+    revision: e6a2ee63da47dd8a64fe93bd26cb4eb23b3dd9dd
     path: mcuxsdk/middleware/soem
     remote: nxp-real-time-edge-sw
     groups:
