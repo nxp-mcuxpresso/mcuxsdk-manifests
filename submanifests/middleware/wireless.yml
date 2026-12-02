@@ -86,11 +86,11 @@ manifest:
   - name: edgefast_open
     userdata:
       owner: junjie.liu@nxp.com
-      track_branch: main
+      track_branch: release/26.12.00
       branch_flow: false
       has_examples: true
     path: mcuxsdk/middleware/edgefast_open
-    revision: a1715cc7adf2859a3975718562c2d5c2835cd081
+    revision: 7dbcced16ddfdcd854f05ace7f4c40660863721d
     repo-path: edgefast-open
     groups:
     - edgefast_open
