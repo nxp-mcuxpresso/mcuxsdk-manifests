@@ -17,7 +17,7 @@ manifest:
       display_name: Wireless Connectivity Framework
       description: Abstraction and Integration Layer for the connectivity Stacks,
         MAC and Link Layers
-    revision: 5d2d768862d0edc7088937034f656744d0744282
+    revision: 2a041f58804973f8f373bccc7575d6146ce12f4f
     path: mcuxsdk/middleware/wireless/framework
     groups:
     - connectivity-framework
@@ -47,7 +47,7 @@ manifest:
       display_name: Wireless BLE Controller
       description: wireless ble_controller middleware
     path: mcuxsdk/middleware/wireless/ble_controller
-    revision: 977d2fea21e5886476774935d2bb740c40f9e076
+    revision: 16e8075151b13120fee57307acd3e8601ba1acec
     groups:
     - ble_controller
     - middleware
@@ -61,7 +61,7 @@ manifest:
       display_name: Wireless BLE stack
       description: BLE
     path: mcuxsdk/middleware/wireless/bluetooth
-    revision: a05b5e035c999ab286013fd4f8364632519f0f4d
+    revision: 560398e9b84043b37daa7a333476f628b41a49cb
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-bluetooth-host
     groups:
     - bluetooth
@@ -76,7 +76,7 @@ manifest:
       display_name: Wireless XCVR Driver
       description: Transceiver Driver for 2.4GHz narrowband radios
     path: mcuxsdk/middleware/wireless/XCVR
-    revision: b0c66213ee0c4368e5ab38d7c076eec69c6ffe7b
+    revision: 2e70f28530418d8e2deb8aa9c7308bd427ee0b83
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-xcvr
     groups:
     - XCVR
@@ -102,7 +102,7 @@ manifest:
       display_name: IEEE 802.15.4 MACPHY Software
       description: Software implementation for the IEEE 802.15.4 MACPHY
     path: mcuxsdk/middleware/wireless/ieee-802.15.4
-    revision: 0156f1bc260d8a8a52b5f9ae1bf1a1a06d1e0190
+    revision: 164f5a9fba5df6dbb37f52f091009d0df952a9f6
     repo-path: mcux-sdk-middleware-ieee_802.15.4
     groups:
     - ieee-802.15.4
@@ -167,7 +167,7 @@ manifest:
       display_name: wpa_supplicant-rtos
       description: wpa_supplicant-rtos
     path: mcuxsdk/middleware/wireless/wpa_supplicant-rtos
-    revision: 6d4fce61e8440679f580537d84b758bce5072472
+    revision: 29cd7c7a5767c507039577c7e3b1277d932f7d81
     groups:
     - wpa_supplicant-rtos
     - wifi_nxp
