@@ -17,7 +17,7 @@ manifest:
       display_name: Motor Control
       description: Motor control examples
     path: mcuxsdk/middleware/motor_control
-    revision: bdbc7dbfa7d557d0badc25ead9f693bd0437e251
+    revision: 77546b723ff60711f30201c229b97358a7f315b0
     repo-path: mcux-motor_control
     groups:
     - motor_control
