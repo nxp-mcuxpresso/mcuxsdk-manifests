@@ -136,7 +136,7 @@ manifest:
     path: mcuxsdk/middleware/tfm/tf-m
     remote: nxp
     repo-path: nxp_tf-m
-    revision: b4bd459875d10dbc9fa7777c3073181181c13d9d
+    revision: 0500797bf24bcfec9c094319c578f69cdc594f9d
     groups:
     - tfm
   - name: psa_crypto_driver
@@ -176,7 +176,7 @@ manifest:
     path: mcuxsdk/middleware/tfm/psa-arch-tests
     remote: nxp
     repo-path: nxp_psa_arch_test
-    revision: f65103cffdd1b16625d5e12b68ccaeaaa65ccd29
+    revision: fb67ca389ab82168463efa6548bf68853c0207af
     groups:
     - tfm
     - security
