@@ -27,7 +27,7 @@ manifest:
         communication. It involves Multicore Manager (MCMGR), Remote Processor Messaging
         - Lite (RPMsg-Lite) and Embedded Remote Procedure Call (eRPC) sw components.
   - name: mcux-mcmgr
-    revision: 750846433fe0efa0ee09cd1582835581db5078f3
+    revision: ab6fe2c35d368022afa2d06386a7e78154f2aa30
     path: mcuxsdk/middleware/multicore/mcmgr
     url: https://github.com/nxp-mcuxpresso/mcux-mcmgr
     groups:
@@ -36,12 +36,12 @@ manifest:
     - ble_nxp
     userdata:
       owner: tomas.galbicka@nxp.com
-      track_branch: main
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: MCMGR
       description: Multicore manager
   - name: rpmsg-lite
-    revision: 865206a5c4b2ba6fb6188ea1e5d2a89aedad2eb7
+    revision: f8a4bce95016cb01ebcd0d80f0f86e6943e6b98b
     path: mcuxsdk/middleware/multicore/rpmsg-lite
     url: https://github.com/nxp-mcuxpresso/rpmsg-lite
     groups:
@@ -50,7 +50,7 @@ manifest:
     - ble_nxp
     userdata:
       owner: tomas.galbicka@nxp.com
-      track_branch: main
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: RPMsg-Lite
       description: Open Asymmetric Multi Processing (OpenAMP) framework project
