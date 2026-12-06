@@ -100,12 +100,12 @@ manifest:
       description: mstp/rstp protocol stack
   - name: lldpd
     repo-path: lldpd
-    revision: 2ce36907229b882ccc18eae35a9e18b9fb47cb5a
+    revision: f6fff36cfa81fb981d49ea6c2f3ae65590a581fc
     path: mcuxsdk/middleware/lldpd
     groups:
     - middleware
     userdata:
-      track_branch: mcux_main
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: LLDP
       description: Link Layer Discovery Protocol daemon
