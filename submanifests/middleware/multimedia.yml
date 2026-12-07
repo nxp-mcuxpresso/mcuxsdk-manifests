@@ -67,7 +67,7 @@ manifest:
       display_name: lvgl
       description: lvgl graphics library
     path: mcuxsdk/middleware/lvgl
-    revision: eba09cef6f9d428ecccb4e4a40ea5c29fc6b2c14
+    revision: 21a94050ca614a649dc9f99ff28f1a218aff0467
     groups:
     - lvgl
     - middleware
