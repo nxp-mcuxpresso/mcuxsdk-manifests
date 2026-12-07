@@ -190,7 +190,7 @@ manifest:
     path: mcuxsdk/middleware/tfm/tf-m-tests
     remote: tf_m_tests
     repo-path: tf-m-tests
-    revision: d97038e2701a395365f66e4ed1be388cfa87595e
+    revision: 465acb8405fb35b12a624a27062e361afe0025e4
     groups:
     - tfm
     - security
