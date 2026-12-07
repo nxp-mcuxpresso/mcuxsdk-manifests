@@ -270,6 +270,6 @@ manifest:
       track_branch: main
       branch_flow: false
     path: mcuxsdk/tools/imgutil
-    revision: main
+    revision: 9bf0ef2d48661064d739882bda6b6988ac8c9bca
     groups:
     - bifrost
