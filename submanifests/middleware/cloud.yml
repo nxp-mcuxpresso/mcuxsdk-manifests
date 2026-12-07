@@ -12,12 +12,12 @@ manifest:
   - name: tinycbor
     userdata:
       owner: michal.chromec@nxp.com
-      track_branch: release/24.12.00
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: TinyCBOR
       description: Concise Binary Object Representation (CBOR) Library
     path: mcuxsdk/middleware/tinycbor
-    revision: 4ea71e4b8e5b559f0c3ef053756cb8856449b491
+    revision: f6efdc95b19c4ec1ca06313311c4b9c4c2e76032
     groups:
     - tinycbor
     - aws_iot
