@@ -19,7 +19,7 @@ manifest:
         network kernels optimized  for Cortex-M cores) - an inference engine for running
         TensorFlow Lite models'
     path: mcuxsdk/middleware/eiq
-    revision: e44e5f53bced4b7e701df3eaca581afaa131d095
+    revision: 38d4dd2140519d7a144e32a4d130edf44a81eb28
     groups:
     - eiq
     - middleware
