@@ -107,7 +107,7 @@ manifest:
     remote: nxp
     repo-path: nxp_mbedtls
     path: mcuxsdk/middleware/mbedtls3x
-    revision: 8735ba2fb090f1caf656aeba364cbad6638fb2e7
+    revision: 888522a34dfb8f8b7d02bd18fec5a9c4dd5cd1cc
     groups:
     - mbedtls3x
     - security
