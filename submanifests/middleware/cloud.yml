@@ -24,13 +24,13 @@ manifest:
   - name: pkcs11
     userdata:
       owner: michal.chromec@nxp.com
-      track_branch: release/24.12.00
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: pkcs11
       description: 'Public Key Cryptography Standard #11 defines generic cryptographic
         token interface.'
     path: mcuxsdk/middleware/pkcs11
-    revision: 555a0c4e4087e7d2ce0b042d978e56f32c5cf6a1
+    revision: d364530a0c0f01f4345e4d40d06aa6c342a6123a
     groups:
     - pkcs11
     - aws_iot
