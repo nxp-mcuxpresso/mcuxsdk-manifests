@@ -17,7 +17,7 @@ manifest:
       display_name: Metering
       description: Metering Library
     path: mcuxsdk/middleware/metering
-    revision: 3ea5615c376ab2027c1c374855c80b9110ce8cfa
+    revision: 71c20204e04b091649f278bcd25f95596094921d
     repo-path: mcux-metering
     groups:
     - metering
