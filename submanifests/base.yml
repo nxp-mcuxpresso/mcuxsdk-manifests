@@ -98,7 +98,7 @@ manifest:
       description: Documentation for NXP MCUXpresso SDK, providing comprehensive reference
         materials
   - name: mcuxsdk-tool-data
-    revision: 601f3f9a4a6c94d83407e61e2f2a69c6e5ed2a1c
+    revision: 238d0179a498e6d3051d453ff3e209644344fc52
     path: mcuxsdk/tool_data
     groups:
     - core
