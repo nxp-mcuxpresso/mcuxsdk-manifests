@@ -261,7 +261,7 @@ manifest:
       track_branch: main
       branch_flow: false
     path: mcuxsdk/middleware/eiq_int
-    revision: 7c16e2ed70ec6c8c71475bbb8404e5ca7d94257c
+    revision: ff9f0dcc584d5498f8208aee47c323516bf1bc07
     groups:
     - bifrost
   - name: mcuxsdk-imgutil
