@@ -75,12 +75,12 @@ manifest:
     repo-path: g2d-dpu
     userdata:
       owner: joshua.wienecke_1@nxp.com
-      track_branch: main
+      track_branch: mcuxsdk_release
       branch_flow: false
       display_name: G2D
       description: G2D set
     path: mcuxsdk/middleware/g2d_dpu
-    revision: 6a60655caef80823cddc49e8950e2e2b29cd51a5
+    revision: 24f58ca334a70183a72d3a629a1bad02f9327047
     groups:
     - g2d_dpu
     - middleware
