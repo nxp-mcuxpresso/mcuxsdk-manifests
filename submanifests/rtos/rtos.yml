@@ -11,7 +11,7 @@ manifest:
   projects:
   - name: freertos-kernel
     path: mcuxsdk/rtos/freertos/freertos-kernel
-    revision: 5fdaa0faa501d9f3c530f717cc4494228f50a905
+    revision: 797544955e161705b245351250febcc0e45d0e4b
     groups:
     - freertos
     - rtos
@@ -50,7 +50,7 @@ manifest:
     - freertos
   - name: corepkcs11
     path: mcuxsdk/rtos/freertos/corepkcs11
-    revision: 98f20a3aae25a80127434569b9d2fe2ffd903789
+    revision: bff772347d389d7680b5aba7640dbcbc97b1b639
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00
@@ -75,7 +75,7 @@ manifest:
     - aws_iot
   - name: coremqtt
     path: mcuxsdk/rtos/freertos/coremqtt
-    revision: cdbda6575d6abde6393e001fd67aa6d1e6eca63c
+    revision: de473078a27460323a66e001c7b2ffcd385141f2
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00
@@ -100,7 +100,7 @@ manifest:
     - aws_iot
   - name: corejson
     path: mcuxsdk/rtos/freertos/corejson
-    revision: 9fe2a951eb0b0390e2d305ed545d9742286d9134
+    revision: e98f6f628b362adf7e1fe6bb5483c3f9457c8213
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00
@@ -125,7 +125,7 @@ manifest:
     - aws_iot
   - name: corehttp
     path: mcuxsdk/rtos/freertos/corehttp
-    revision: 23f21353ab276fd7b6417cde725d83c1803c4efb
+    revision: f48b8d5fc982b40c9db2ebdb60af7d0e0bf2806c
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00
@@ -150,7 +150,7 @@ manifest:
     - aws_iot
   - name: backoffalgorithm
     path: mcuxsdk/rtos/freertos/backoffalgorithm
-    revision: 1cdcee0df0f298134c098f053a532e47bfb061dc
+    revision: 8df7b5a9c4dd6598c7ed322bc6cb72c5b2f20cc3
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00
@@ -177,7 +177,7 @@ manifest:
     - aws_iot
   - name: freertos-plus-tcp
     path: mcuxsdk/rtos/freertos/freertos-plus-tcp
-    revision: 60186a67da9427603b3b86b1a24881af949d2fdf
+    revision: 09fff9d9a20fe601955473d6c4885b90215b10cf
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00
@@ -200,7 +200,7 @@ manifest:
     - freertos
   - name: lab-project-freertos-posix
     path: mcuxsdk/rtos/freertos/lab-project-freertos-posix
-    revision: b8fe3930e37d9ef84af56dd26df000bc638ad4aa
+    revision: 1edde6e952e93dd7438bda7c8774801f5fc9b543
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00
