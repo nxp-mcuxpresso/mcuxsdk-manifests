@@ -36,7 +36,7 @@ manifest:
   - name: CMSIS
     repo-path: mcu-sdk-cmsis
     path: mcuxsdk/arch/arm/CMSIS
-    revision: 4a34231128606cc6fa3c794b7ab0fc492c7ce230
+    revision: bfd6ad1f9bb0262aa6f70e55ac9afde9f499573e
     groups:
     - core
     - ble_nxp
