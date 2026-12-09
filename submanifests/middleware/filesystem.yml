@@ -51,6 +51,6 @@ manifest:
       display_name: littlefs
       description: LittleFS filesystem stack
     path: mcuxsdk/middleware/littlefs
-    revision: 6a5d8c7b5e558d6021ae5efac0e945d20da9ed89
+    revision: dad02fef2b1743e3e101bbbfad5c6eb48cf9469d
     groups:
     - littlefs
