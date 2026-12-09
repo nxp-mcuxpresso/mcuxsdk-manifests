@@ -44,7 +44,7 @@ manifest:
       display_name: FreeRTOS Drivers
       description: FreeRTOS peripheral drivers for MCUXpresso SDK
     path: mcuxsdk/rtos/freertos/freertos-drivers
-    revision: 6740f21eef394523140c396a38e732f6e5b1b17c
+    revision: 35a2b0e5edd1ab63bc11d5dc9ca3fed254509622
     groups:
     - rtos
     - freertos
