@@ -129,7 +129,7 @@ manifest:
       display_name: NXP Wi-Fi
       description: NXP Wi-Fi
     path: mcuxsdk/middleware/wifi_nxp
-    revision: ab4b736334804e6f3685a70b6869c5b077200701
+    revision: d80da21c2b1be1649ca6d459cd43072d9c858fac
     url: https://github.com/NXP/wifi_nxp
     groups:
     - wifi_nxp
