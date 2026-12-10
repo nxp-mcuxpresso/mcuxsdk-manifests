@@ -77,7 +77,7 @@ manifest:
       branch_flow: false
   - name: framework-int
     path: mcuxsdk/middleware/wireless/framework_private
-    revision: 8bc4504893bc29b9e4594c9530156f09e7d5eb12
+    revision: c0b8b6020152bcb6a835dd9d44d9dd5398b37bd9
     groups:
     - bifrost
     userdata:
