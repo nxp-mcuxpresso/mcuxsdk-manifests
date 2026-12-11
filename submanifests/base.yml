@@ -86,7 +86,7 @@ manifest:
       description: NXP MCU SDK components and board-specific peripheral driver libraries
   - name: mcu-sdk-doc
     repo-path: mcuxsdk-doc
-    revision: 2e6796c9d60978cfb2e8f084f5e6136416f8141a
+    revision: 8b2b5294c0142b3394284c35c2f4db6a19553ceb
     path: mcuxsdk/docs
     west-commands: scripts/west_commands.yml
     groups:
