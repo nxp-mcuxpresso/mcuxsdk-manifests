@@ -69,11 +69,11 @@ manifest:
       branch_flow: false
   - name: MIR
     path: mcuxsdk/MIR
-    revision: 02223cabf7a5e0e842ab5f13971c1314dbe92df3
+    revision: 161369743ed7e104c67fb94bf995c0287544eac6
     groups:
     - bifrost
     userdata:
-      track_branch: main
+      track_branch: 26_12_00_cr1
       branch_flow: false
   - name: framework-int
     path: mcuxsdk/middleware/wireless/framework_private
