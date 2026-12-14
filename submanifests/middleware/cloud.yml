@@ -43,6 +43,6 @@ manifest:
       display_name: llhttp
       description: HTTP parser in LLVM IR
     path: mcuxsdk/middleware/llhttp
-    revision: a37a2a84560f9e562463d427cd21c7f6a0ea1f41
+    revision: b3a82e063d591f56db98fc13702f4d7fe96fb16c
     groups:
     - aws_iot
