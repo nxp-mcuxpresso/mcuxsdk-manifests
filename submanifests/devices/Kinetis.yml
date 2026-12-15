@@ -10,7 +10,7 @@ manifest:
     remote: nxp-mcuxpresso
   projects:
   - name: mcux-devices-kinetis
-    revision: d7cf09bd6af36a61c0b35273c4eb49ae2d00b854
+    revision: ca9a072a8a5adbfc243c2d3a39a348027de8ca5a
     path: mcuxsdk/devices/Kinetis
     groups:
     - core
