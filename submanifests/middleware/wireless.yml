@@ -111,12 +111,12 @@ manifest:
   - name: ethermind
     userdata:
       owner: vinit.mehta@nxp.com
-      track_branch: main
+      track_branch: release/26.12.00
       branch_flow: false
       display_name: Bluetooth and Bluetooth Low Energy Host Stack
       description: Bluetooth and Bluetooth Low Energy Host Stack.
     path: mcuxsdk/middleware/wireless/ethermind
-    revision: c58316dd177ff3c9891da35e6487d0fb7896969a
+    revision: 5bfa405c55a932afa2aa5f67929fc705450fd904
     url: https://github.com/nxp-mcuxpresso/mcux-sdk-middleware-ethermind
     groups:
     - ethermind
