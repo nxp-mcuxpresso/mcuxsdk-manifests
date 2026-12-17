@@ -10,7 +10,7 @@ manifest:
     remote: nxp-mcuxpresso
   projects:
   - name: maestro
-    revision: 393654119d755af992a99cbaa585580de02c27eb
+    revision: 551acc8e5b543ded6e7fe5db299441d788bcd910
     path: mcuxsdk/middleware/audio_voice/maestro
     groups:
     - maestro
