@@ -12,7 +12,7 @@ manifest:
   - name: bifrost
     path: bifrost
     remote: nxp-zephyr
-    revision: 13ceb2a8b692b250382a67c3fb711e95aad19c9e
+    revision: 1143552b9a482aad8b8f1cf69aec562ea9c5ee60
     west-commands: scripts/west_commands.yml
     groups:
     - bifrost
