@@ -86,7 +86,7 @@ manifest:
       branch_flow: false
   - name: hciot-threadx
     path: mcuxsdk/examples/wireless_examples/reference_design/health_care_iot_threadx
-    revision: 2c06fd9601bb1ef0a9c669188f1f95a7a39eb096
+    revision: 848f33672557c008ea46d17cb694488d120a3847
     groups:
     - bifrost
     userdata:
@@ -97,7 +97,7 @@ manifest:
       description: Health Care IoT Reference Design using ThreadX RTOS
   - name: threadx
     path: mcuxsdk/rtos/eclipse-threadx/threadx
-    revision: 61eafc0f290e1bf128971b8ac3761b83c9c41933
+    revision: e8c316a7cdb75f37e030a3aa0c32385a50d5346e
     groups:
     - bifrost
     userdata:

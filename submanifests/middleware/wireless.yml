@@ -17,7 +17,7 @@ manifest:
       display_name: Wireless Connectivity Framework
       description: Abstraction and Integration Layer for the connectivity Stacks,
         MAC and Link Layers
-    revision: a81527ba4a33c0d7ea4590cf48cc1b4333bf582e
+    revision: f71c515752b75f479c5a29b76d534aa22674fc2e
     path: mcuxsdk/middleware/wireless/framework
     groups:
     - connectivity-framework
