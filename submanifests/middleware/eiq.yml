@@ -32,7 +32,7 @@ manifest:
       description: Software library for running machine learning models on embedded
         devices
     path: mcuxsdk/middleware/eiq/tensorflow-lite
-    revision: e3f318d2baee6823de395f1943d0ea516781d2a9
+    revision: f9158b6fdbbf7cafcb0a87e04e408749b038a225
     groups:
     - eiq
     - middleware
