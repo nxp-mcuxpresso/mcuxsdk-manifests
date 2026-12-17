@@ -30,7 +30,7 @@ manifest:
       description: 'Public Key Cryptography Standard #11 defines generic cryptographic
         token interface.'
     path: mcuxsdk/middleware/pkcs11
-    revision: d364530a0c0f01f4345e4d40d06aa6c342a6123a
+    revision: f4f21cc114247009fe49d4f449e7a9987e9dc08b
     groups:
     - pkcs11
     - aws_iot
