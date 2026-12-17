@@ -11,7 +11,7 @@ manifest:
   projects:
   - name: freertos-kernel
     path: mcuxsdk/rtos/freertos/freertos-kernel
-    revision: 797544955e161705b245351250febcc0e45d0e4b
+    revision: f289b1962dd66094317ebd0478502242cc9e0f36
     groups:
     - freertos
     - rtos
@@ -177,7 +177,7 @@ manifest:
     - aws_iot
   - name: freertos-plus-tcp
     path: mcuxsdk/rtos/freertos/freertos-plus-tcp
-    revision: 09fff9d9a20fe601955473d6c4885b90215b10cf
+    revision: 0201267e2bdf5ceb370a41cd54886730eb6bfb71
     userdata:
       owner: michal.princ@nxp.com
       track_branch: release/26.12.00
