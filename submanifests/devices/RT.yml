@@ -11,7 +11,7 @@ manifest:
   projects:
   - name: mcux-devices-rt
     path: mcuxsdk/devices/RT
-    revision: 33778242bc107a924cc1b55b05bd404a12cd4d16
+    revision: c874f096b4e06ef50dd800516e1c1c88501decf6
     groups:
     - core
     userdata:

@@ -10,7 +10,7 @@ manifest:
     remote: nxp-mcuxpresso
   projects:
   - name: mcux-devices-dsc
-    revision: 5e2232402f0c4ec094d61e556454bf752ca08a4d
+    revision: 0e7f16d554115ec9da18c4c2eb311095e90308bc
     path: mcuxsdk/devices/DSC
     groups:
     - core
