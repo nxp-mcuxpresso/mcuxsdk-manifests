@@ -17,7 +17,7 @@ manifest:
       display_name: neo_isp
       description: Middleware for image processing
     path: mcuxsdk/middleware/neo_isp
-    revision: 71fcb87e4ee958a9dfff6e919e0ab2c518f788ee
+    revision: 040b9b781c4147860b3def344a00f0ff974c3630
     repo-path: neo_isp
     groups:
     - neo_isp
