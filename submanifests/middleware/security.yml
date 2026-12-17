@@ -62,7 +62,7 @@ manifest:
       display_name: secure-subsystem
       description: Secure subsystem library - SSS APIs
     path: mcuxsdk/middleware/secure-subsystem
-    revision: fe0a1a9d0ecac6c549a648f50297c490f3d724f4
+    revision: 85d75f331839b7b4436167e8d0897b1f15caac5b
     url: https://github.com/nxp-mcuxpresso/mcux-secure-subsystem
     groups:
     - secure-subsystem
